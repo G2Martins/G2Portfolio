@@ -50,6 +50,7 @@
   ul.bul li::before { content: "•"; position: absolute; left: -10pt; }
 
   .rows li { list-style: none; line-height: 13.7pt; }
+  .edu + .edu { margin-top: 2.5pt; }
   .dot { margin: 0 4pt; }
 </style>
 </head>
@@ -102,7 +103,8 @@
 
 <section>
   <h2>{{ labels.education }}</h2>
-  <p class="just"><b>{{ education.degree }}</b> · {{ education.detail }}</p>
+  {% for e in education %}<p class="just edu"><b>{{ e.degree }}</b> · {{ e.detail }}</p>
+  {% endfor %}
 </section>
 
 <section>

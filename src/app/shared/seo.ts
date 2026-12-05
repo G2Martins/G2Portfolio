@@ -39,7 +39,7 @@ export function personNode(lang: Lang) {
       { '@type': 'Organization', name: 'Brasal Participações' },
       { '@id': `${GROVIC.url}/#organization` },
     ],
-    alumniOf: { '@type': 'CollegeOrUniversity', name: EDUCATION.school, url: 'https://www.iesb.br' },
+    alumniOf: EDUCATION.map((e) => ({ '@type': 'CollegeOrUniversity', name: e.school, url: e.url })),
     knowsAbout: SKILLS.flatMap((s) => s.items).slice(0, 30),
     knowsLanguage: ['pt-BR', 'en', 'es'],
     hasCredential: CERTS.map((c) => ({

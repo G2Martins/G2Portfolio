@@ -2,36 +2,85 @@
   "lang": "pt-BR",
   "out": "public/cv/gustavo-martins-gripaldi-cv.pdf",
   "meta": {
-    "title": "Gustavo Martins Gripaldi | Currículo (Engenharia de Dados & Full Stack)",
-    "subject": "Currículo de Gustavo Martins Gripaldi, Engenheiro de Dados e Desenvolvedor Full Stack, Brasília-DF",
-    "keywords": "Gustavo Martins Gripaldi, Engenharia de Dados, Data Engineering, Snowflake, SQL, PySpark, Power BI, Microsoft Fabric, Python, Angular, Full Stack, Brasília"
+    "title": "Gustavo Martins Gripaldi | Currículo (Engenheiro de Dados, Snowflake)",
+    "subject": "Currículo de Gustavo Martins Gripaldi, Engenheiro de Dados (Snowflake, Microsoft Fabric, Python, SQL) e pós-graduando em AI Scientist, Brasília-DF",
+    "keywords": "Gustavo Martins Gripaldi, Engenheiro de Dados, Engenharia de Dados, Data Engineer, Snowflake, Microsoft Fabric, Apache Iceberg, Snowpark, Python, SQL, PySpark, ETL, ELT, Lakehouse, Arquitetura Medallion, Power BI, Streamlit, Machine Learning, IA Generativa, MCP, LGPD, Brasília"
   },
   "labels": {
     "summary": "Resumo Profissional",
-    "skills": "Habilidades Técnicas",
+    "skills": "Competências Técnicas",
     "experience": "Experiência Profissional",
-    "projects": "Projetos Relevantes",
+    "projects": "Projetos",
     "education": "Formação Acadêmica",
     "certs": "Certificações",
     "languages": "Idiomas",
     "verify": "Verificar credencial"
   },
   "name": "Gustavo Martins Gripaldi",
-  "headline": ["Engenharia de Dados & Desenvolvimento Full Stack", "Python", "SQL", "Power BI", "Microsoft Fabric", "ETL"],
-  "contact": ["Brasília, DF, Brasil", "(61) 99500-8118", "gustavogripaldi@outlook.com"],
-  "links": [
-    { "label": "LinkedIn", "text": "linkedin.com/in/g2martins", "url": "https://www.linkedin.com/in/g2martins" },
-    { "label": "GitHub", "text": "github.com/G2Martins", "url": "https://github.com/G2Martins" },
-    { "label": "Portfólio", "text": "g2portfolio.grovicdata.com", "url": "https://g2portfolio.grovicdata.com/" }
+  "headline": [
+    "Engenheiro de Dados",
+    "Snowflake",
+    "Microsoft Fabric",
+    "Python",
+    "SQL",
+    "IA Aplicada"
   ],
-  "summary": "Profissional de dados com mais de 3 anos de experiência unindo Engenharia de Dados e Desenvolvimento de Software. Atuo na modernização de arquiteturas de dados com Microsoft Fabric, PySpark e Azure Data Lake, na construção de pipelines de ETL/ELT e na modelagem dimensional (Star Schema, arquitetura Medallion) para Lakehouses. Domino Python, SQL e Power BI (DAX avançado), além de possuir base sólida em desenvolvimento Full Stack (Java, Spring Boot, Angular) consolidada em projeto governamental. Foco em automação de processos, governança de dados (LGPD) e geração de indicadores estratégicos para o negócio.",
+  "contact": [
+    "Brasília, DF, Brasil",
+    "(61) 99500-8118",
+    "gustavogripaldi@outlook.com"
+  ],
+  "links": [
+    {
+      "label": "LinkedIn",
+      "text": "linkedin.com/in/g2martins",
+      "url": "https://www.linkedin.com/in/g2martins"
+    },
+    {
+      "label": "GitHub",
+      "text": "github.com/G2Martins",
+      "url": "https://github.com/G2Martins"
+    },
+    {
+      "label": "Portfólio",
+      "text": "g2portfolio.grovicdata.com",
+      "url": "https://g2portfolio.grovicdata.com/"
+    }
+  ],
+  "summary": "Engenheiro de Dados com mais de 2 anos de experiência entre engenharia de dados e desenvolvimento de software. Na Brasal, atuo na migração da plataforma de dados do Microsoft Fabric para o Snowflake: arquitetura Medallion com Dynamic Iceberg Tables, ingestão de APIs em Snowpark Python, orquestração por task graphs, governança alinhada à LGPD e uma camada semântica (Semantic Views e servidores MCP) que conecta agentes de IA aos dados com segurança. Antes, entreguei na PGFN uma plataforma de repositório digital em Java, Spring Boot e Angular. Bacharel em Engenharia de Computação pelo IESB (2026) e pós-graduando em AI Scientist na FIAP, com foco em Machine Learning, IA generativa e MLOps.",
   "skills": [
-    { "label": "Engenharia de Dados & BI", "text": "Snowflake, Microsoft Fabric, PySpark, Pentaho Data Integration (PDI), Azure Data Lake, Azure Synapse, OneLake, Pipelines de ETL/ELT, Modelagem Dimensional, Star Schema, Arquitetura Medallion, Lakehouse, Data Warehouse, Governança de Dados, DataOps, Data Quality." },
-    { "label": "Linguagens & Backend", "text": "Python (Pandas, FastAPI), SQL, Java, Spring Boot, C/C++, APIs REST." },
-    { "label": "Bancos de Dados", "text": "PostgreSQL, Oracle, SQL Server, MySQL, MongoDB, Apache Solr." },
-    { "label": "Visualização & Modelagem", "text": "Power BI, DAX Avançado, Dashboards Interativos, Storytelling de Dados." },
-    { "label": "Desenvolvimento Full Stack", "text": "Angular, TypeScript, HTML, CSS, Tailwind CSS, Integração de APIs." },
-    { "label": "DevOps & Ferramentas", "text": "Git, GitLab, Docker, Linux, Power Automate, Jira, Agidesk, SAP ECC." }
+    {
+      "label": "Engenharia de Dados",
+      "text": "Snowflake (Dynamic Tables, Apache Iceberg, Snowpark Python, Tasks, Streamlit in Snowflake), Microsoft Fabric, Azure Synapse, OneLake, PySpark, SQL, Pentaho Data Integration (PDI), pipelines ETL/ELT, Arquitetura Medallion, Lakehouse, Data Warehouse, Modelagem Dimensional (Star Schema)."
+    },
+    {
+      "label": "IA e Machine Learning",
+      "text": "scikit-learn, XGBoost, Optuna, pandas, NumPy, Snowflake Cortex (Semantic Views, Cortex Agents), MCP (Model Context Protocol), integração de LLMs."
+    },
+    {
+      "label": "Governança e FinOps",
+      "text": "RBAC, masking policies, LGPD, Data Quality, DataOps, monitoramento de custo em nuvem."
+    },
+    {
+      "label": "BI e Visualização",
+      "text": "Power BI (DAX avançado), Streamlit, dashboards e storytelling de dados."
+    },
+    {
+      "label": "Linguagens e Backend",
+      "text": "Python (FastAPI), SQL, Java (Spring Boot), TypeScript, Rust, C/C++, APIs REST e SOAP."
+    },
+    {
+      "label": "Bancos de Dados",
+      "text": "PostgreSQL, Oracle, SQL Server, MySQL, MongoDB, Supabase, Apache Solr."
+    },
+    {
+      "label": "Frontend",
+      "text": "Angular, React, Next.js, Tailwind CSS."
+    },
+    {
+      "label": "DevOps e Ferramentas",
+      "text": "Git, GitHub, GitLab, Docker, Linux, Terraform, AWS, Snowflake CLI, Power Automate, Jira, SAP ECC."
+    }
   ],
   "experience": [
     {
@@ -40,12 +89,25 @@
       "place": "Brasília, DF",
       "period": "Set/2025 – Atual",
       "bullets": [
-        "Otimizei pipelines de engenharia de dados no Pentaho Data Integration e rotinas em Python para consumo analítico de APIs do ERP SAP ECC, reduzindo o tempo de processamento de cargas pesadas de 4 horas para 1 hora.",
-        "Arquitetei Lakehouses modernos no Microsoft Fabric e Azure Synapse sob a arquitetura Medallion e modelagem Star Schema, integrando fontes heterogêneas (SQL Server, Oracle, MySQL e APIs) no OneLake para centralizar tabelas fato e dimensão.",
-        "Automatizei a ingestão e o tratamento de relatórios analíticos da plataforma SULTS diretamente no Power BI, eliminando 100% dos processos manuais de exportação semanal e aumentando a agilidade na tomada de decisão em 40%.",
-        "Estruturei painéis gerenciais de performance comercial com DAX avançado e modelagem complexa no Power BI, entregando visibilidade em tempo real sobre recebimentos futuros, carteira líquida e regras de comissões.",
-        "Gerenciei requisitos técnicos e a governança de demandas analíticas via Jira e Agidesk, reduzindo em 50% o índice de chamados atrasados e a taxa de reabertura de ordens de serviço.",
-        "Estabeleci diretrizes de governança de dados alinhadas à LGPD, desenhando fluxos de DataOps, critérios de Data Quality e a nomeação formal de Data Owners."
+        "Atuo na migração da plataforma de dados do Microsoft Fabric e do Azure Synapse para o Snowflake Enterprise na Azure: arquitetura Medallion (Bronze, Silver, Gold e Platinum) com Dynamic Iceberg Tables, orquestração por task graphs e a conta inteira como código no Git (RBAC, warehouses, secrets e network policies).",
+        "Reescrevi ingestões de APIs REST e SOAP (Agidesk, LG, Sults, Runflow e SharePoint via Microsoft Graph) como stored procedures em Snowpark Python, com carga incremental por hash (MERGE) e validação da coleta: a carga do Agidesk caiu de 1h05 para 29 min, com 56% menos créditos, e a do LG (RH) de 3h55 para 23 min nos dias úteis.",
+        "Desenvolvi em Python um conversor de notebooks PySpark do Fabric para o Snowflake (SQL e Snowpark Connect) que gera a camada Silver, as procedures e os task graphs de cada projeto, com testes que rodam sem rede e sem conta.",
+        "Publiquei Semantic Views e 6 servidores MCP gerenciados no Snowflake para que o Claude e agentes de IA da Runflow consultem indicadores governados de atendimento, RH e vendas, com mascaramento de dados pessoais.",
+        "Migrei painéis do Power BI para Streamlit in Snowflake (atendimento ao cliente, performance de RPA e agentes, FinOps) com acesso por departamento e publicação versionada; o runtime de container reduziu o custo estimado dos 3 apps de cerca de 125 para 80 créditos por mês.",
+        "Estruturei governança e FinOps da nova plataforma: hierarquia RBAC por projeto, masking policies por tag de dado pessoal, guia LGPD aplicado à conta e painel de custo por projeto, área e carga.",
+        "No Microsoft Fabric e no Azure Synapse, construí lakehouses Medallion com Star Schema (SQL Server, Oracle, MySQL e APIs no OneLake) e reduzi cargas do ERP SAP ECC de 4 h para 1 h com Pentaho Data Integration e Python.",
+        "Automatizei a ingestão de relatórios da plataforma SULTS no Power BI, eliminando 100% da exportação manual semanal, e reduzi em 50% os chamados atrasados com governança de demandas no Jira e no Agidesk.",
+        "Reconhecimentos: Agente Top da Semana do Parceiro 2026 (mais de 100 chamados, 100% de satisfação), Destaque do Mês em Performance (mar/2026) e em Clima (nov/2025)."
+      ]
+    },
+    {
+      "role": "Cofundador e Engenheiro de Software",
+      "org": "Grovic Data",
+      "place": "Remoto",
+      "period": "2026 – Atual",
+      "bullets": [
+        "Cofundei a Grovic Data, empresa de dados, IA e automação para pequenas e médias empresas, em conformidade com a LGPD.",
+        "Construí o ProntuSMART, prontuário eletrônico em produção na Clínica Escola de Fisioterapia da UCB (Angular, FastAPI, MongoDB, RBAC e JWT), e desenvolvo o Valerium, plataforma SaaS multi-tenant white-label (Next.js, Hono, tRPC, Drizzle e Supabase)."
       ]
     },
     {
@@ -54,10 +116,9 @@
       "place": "Brasília, DF",
       "period": "Abr/2025 – Set/2025",
       "bullets": [
-        "Desenvolvi scripts em Python para automatizar a migração e o tratamento de dados do ecossistema legado Rhevolution para a plataforma LG (Projeto Gente 360°), processando mais de 136 mil linhas de exames e 20 mil registros de atestados médicos.",
-        "Implementei fluxo de automação entre Microsoft Forms e Microsoft Lists via Power Automate para Avaliação Psicossocial (conformidade com a norma NR1), eliminando a manipulação manual e aplicando regras de negócio com alertas visuais por pontuação.",
-        "Criei o painel analítico “BI Ações” no Power BI para consolidação de campanhas internas, reduzindo em mais de 70% o tempo de levantamento de informações e gerando insights automáticos de produtividade.",
-        "Sistematizei o monitoramento financeiro de despesas operacionais no modelo de dados “BI Custo Fixo”, centralizando o histórico no Power BI para subsidiar decisões de investimento e identificação precoce de gargalos."
+        "Automatizei em Python a migração do sistema legado Rhevolution para a plataforma LG (Projeto Gente 360°): mais de 136 mil linhas de exames e 20 mil atestados médicos.",
+        "Implementei fluxo entre Microsoft Forms e Microsoft Lists com Power Automate para a Avaliação Psicossocial (NR-1), com regras de negócio e alertas por pontuação.",
+        "Criei o painel BI Ações no Power BI, reduzindo em mais de 70% o tempo de levantamento de informações, e o modelo BI Custo Fixo para monitorar despesas operacionais."
       ]
     },
     {
@@ -66,46 +127,103 @@
       "place": "Brasília, DF",
       "period": "Jan/2024 – Abr/2025",
       "bullets": [
-        "Customizei e implementei a plataforma de repositório digital DSpace do zero no ambiente corporativo da PGFN, entregando o ecossistema completo em 8 meses (ante 1,5 ano estimado por consultorias externas) e gerando economia direta de R$ 1 milhão aos cofres públicos.",
-        "Arquitetei componentes de backend em Java, Spring Boot, Maven e Apache Tomcat integrados a PostgreSQL e indexação via Apache Solr, garantindo a extração automatizada de metadados de arquivos PDF.",
-        "Desenvolvi interface web unificada em Angular, TypeScript, Tailwind CSS e HTML, com funcionalidade avançada de busca por taxonomia e filtragem parametrizada de metadados.",
-        "Reduzi em 85% o tempo operacional das equipes na transferência manual de informações de pareceres jurídicos para planilhas, otimizando a gestão documental.",
-        "Conteinerizei a aplicação com Docker e implementei o deploy em servidores Linux; gerenciei o versionamento no GitLab e documentei tecnicamente as customizações."
-      ]
-    },
-    {
-      "role": "Estagiário de Marketing",
-      "org": "Formatech Reformas",
-      "place": "João Pessoa, PB",
-      "period": "Jan/2021 – Dez/2022",
-      "bullets": [
-        "Gerenciei redes sociais e produzi conteúdo gráfico e audiovisual (Canva, Photoshop, Adobe Premiere Pro); apoiei o CEO no lançamento de notas fiscais e no atendimento a clientes, fortalecendo a reputação da marca."
+        "Customizei e implantei do zero o repositório digital DSpace da Coordenação-Geral de Assuntos Tributários: entregue em 8 meses (consultorias estimavam 1,5 ano), com economia direta de R$ 1 milhão.",
+        "Desenvolvi o backend em Java, Spring Boot, Maven e Tomcat com PostgreSQL e indexação Apache Solr, e a interface em Angular, TypeScript e Tailwind CSS com busca por taxonomia e filtros de metadados.",
+        "Automatizei em Python a extração de metadados de pareceres jurídicos para planilhas e para o DSpace, reduzindo em 85% o tempo operacional; conteinerizei com Docker, fiz deploy em Linux e versionei no GitLab.",
+        "Desempenho avaliado como excelente pela Coordenação-Geral de TI, com recomendação para integrar a equipe de desenvolvimento e sustentação dos sistemas da PGFN."
       ]
     }
   ],
   "projects": [
-    { "name": "SafeDoc-DF (Desafio Participa DF)", "text": "Plataforma full-stack de detecção automática de dados pessoais (CPF, RG, e-mail) em pedidos de acesso à informação, com classificação de risco, anonimização e API REST, apoiando a conformidade com LAI e LGPD. Avaliado por métricas de Precisão, Recall e F1-Score." },
-    { "name": "Calendário Web", "text": "Sistema de gestão de eventos com backend em Java 17 + Spring Boot e frontend em Angular 14 + Tailwind CSS, incluindo autenticação, eventos multi-dia, convites e API REST." },
-    { "name": "Modelos Preditivos (Python / scikit-learn)", "text": "Regressão Logística Múltipla e Multinomial para previsão de resultados esportivos e intenção de voto, com pré-processamento, one-hot encoding e visualização de features (Pandas, NumPy, Matplotlib, Seaborn)." }
+    {
+      "name": "Routify (TCC aprovado)",
+      "text": "Roteamento preditivo para Brasília: modelo XGBoost ajustado com Optuna e validado em séries temporais, treinado com 1,65 milhão de leituras da TomTom em cerca de 630 vias, prevê o congestionamento de cada trecho (erro típico de ±37 s, 37% menor que o histórico) e o A* traça a rota. App em Expo e API em FastAPI."
+    },
+    {
+      "name": "SafeDoc-DF (Desafio Participa DF)",
+      "text": "Detecção e anonimização de dados pessoais (LAI e LGPD) em pedidos de acesso à informação, com score de risco e avaliação por precisão, recall e F1; motor de 20 regras portado de Python para TypeScript com paridade de 264 de 264 casos."
+    },
+    {
+      "name": "G2 Boost",
+      "text": "App desktop de otimização do Windows em Rust (Tauri 2) e React 19, com 62 ajustes reversíveis e um servidor MCP de 60 ferramentas para assistentes de IA operarem o app."
+    },
+    {
+      "name": "PredictWin LoL e Eleições SP 2024",
+      "text": "Modelos de regressão logística (scikit-learn) transformados em apps de dados, com inferência no navegador idêntica ao Python, ROC, calibração e avaliação honesta contra a linha de base."
+    }
   ],
-  "education": {
-    "degree": "Bacharelado em Engenharia da Computação",
-    "detail": "Instituto de Educação Superior de Brasília (IESB), Brasília, DF | Mar/2023 – Dez/2026 (em andamento). Monitor de Algoritmos e Programação de Computadores (APC I)."
-  },
+  "education": [
+    {
+      "degree": "Pós-graduação lato sensu em AI Scientist (Ciência de Dados e Modelagem de IA)",
+      "detail": "FIAP, EAD, 360 h | Dez/2026 – Jan/2028 (previsto). Machine Learning, séries temporais, Deep Learning, NLP, IA generativa (LLMs, RAG, agentes e LangChain) e MLOps."
+    },
+    {
+      "degree": "Bacharelado em Engenharia de Computação",
+      "detail": "Centro Universitário IESB, Brasília, DF | Fev/2023 – Dez/2026. TCC aprovado: Routify. Monitor de Algoritmos e Programação de Computadores (APC I)."
+    }
+  ],
   "certs": [
-    { "name": "AI Skills Fest 2026", "issuer": "Microsoft", "year": "2026", "url": "https://www.credly.com/badges/8001e6ec-67ca-427e-bb84-cf1097341025/linked_in_profile" },
-    { "name": "SAP Analytics Cloud: Data Connections e Performance", "issuer": "SAP", "year": "2026", "url": "https://badger.learning.sap.com/verify/xytih-luvup-nipyd-negoc-fofic" },
-    { "name": "Ask Questions to Make Data-Driven Decisions", "issuer": "Google", "year": "2026", "url": "https://www.coursera.org/account/accomplishments/verify/4MUK6I6H8OF6" },
-    { "name": "Foundations: Data, Data, Everywhere", "issuer": "Google", "year": "2026", "url": "https://www.coursera.org/account/accomplishments/verify/UW3IAVYE62WR" },
-    { "name": "Formação Python Fundamentals", "issuer": "DIO", "year": "2026", "url": "https://www.dio.me/certificate/1HLDDOYX/share" },
-    { "name": "Dynamics 365 CRM e Power Platform", "issuer": "Smart Consulting", "year": "2025", "url": "https://www.linkedin.com/in/g2martins/overlay/Certifications/1901593613/treasury/?profileId=ACoAADmYn4EBKoRHNKjuMa0dX-t0XgOvs3_m_E8" },
-    { "name": "Formação Angular Developer", "issuer": "DIO", "year": "2024", "url": "https://www.dio.me/certificate/W9DVXIFM/share" },
-    { "name": "Santander Bootcamp: Fullstack Java + Angular e Backend Java", "issuer": "DIO", "year": "2024", "url": "https://www.dio.me/certificate/ZLR6VNRL/share" },
-    { "name": "PostgreSQL: Conceitos e Melhores Práticas", "issuer": "DIO", "year": "2024", "url": "https://www.dio.me/certificate/5B1FE78F/share" }
+    {
+      "name": "Google Data Analytics Professional Certificate",
+      "issuer": "Google",
+      "year": "2026",
+      "url": "https://www.coursera.org/account/accomplishments/professional-cert/P6OB1DH8NRQG"
+    },
+    {
+      "name": "AI Skills Fest 2026",
+      "issuer": "Microsoft",
+      "year": "2026",
+      "url": "https://www.credly.com/badges/8001e6ec-67ca-427e-bb84-cf1097341025/linked_in_profile"
+    },
+    {
+      "name": "SAP Analytics Cloud: Data Connections e Performance",
+      "issuer": "SAP",
+      "year": "2026",
+      "url": "https://badger.learning.sap.com/verify/xytih-luvup-nipyd-negoc-fofic"
+    },
+    {
+      "name": "Formação Python Fundamentals",
+      "issuer": "DIO",
+      "year": "2026",
+      "url": "https://www.dio.me/certificate/1HLDDOYX/share"
+    },
+    {
+      "name": "Dynamics 365 CRM e Power Platform",
+      "issuer": "Smart Consulting",
+      "year": "2025",
+      "url": "https://www.linkedin.com/in/g2martins/details/certifications/"
+    },
+    {
+      "name": "Formação Angular Developer",
+      "issuer": "DIO",
+      "year": "2024",
+      "url": "https://www.dio.me/certificate/W9DVXIFM/share"
+    },
+    {
+      "name": "Santander Bootcamp: Fullstack Java + Angular e Backend Java",
+      "issuer": "DIO",
+      "year": "2024",
+      "url": "https://www.dio.me/certificate/ZLR6VNRL/share"
+    },
+    {
+      "name": "PostgreSQL: Conceitos e Melhores Práticas",
+      "issuer": "DIO",
+      "year": "2024",
+      "url": "https://www.dio.me/certificate/5B1FE78F/share"
+    }
   ],
   "languages": [
-    { "name": "Português", "level": "Nativo" },
-    { "name": "Inglês", "level": "Intermediário (Professional Working)" },
-    { "name": "Espanhol", "level": "Básico" }
+    {
+      "name": "Português",
+      "level": "Nativo"
+    },
+    {
+      "name": "Inglês",
+      "level": "Intermediário (profissional)"
+    },
+    {
+      "name": "Espanhol",
+      "level": "Básico"
+    }
   ]
 }

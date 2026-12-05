@@ -1,6 +1,6 @@
 # CV (fonte)
 
-**Última revisão:** 2026-11-10
+**Última revisão:** 2026-12-05
 
 Fonte dos PDFs do currículo servidos pelo site:
 
@@ -10,7 +10,7 @@ Fonte dos PDFs do currículo servidos pelo site:
 | `en.json` | `public/cv/gustavo-martins-gripaldi-cv-en.pdf` |
 
 - `pt.json` / `en.json`: todo o conteúdo (texto, links, metadados do PDF). Editar aqui.
-- `template.html`: layout + CSS (Jinja2). Uma coluna, A4, Carlito, azul `#14345c`.
+- `template.html`: layout + CSS (Jinja2). Uma coluna, A4, Carlito, azul `#14345c`. `education` é lista (pós e graduação).
 - `fonts/`: Carlito Regular/Bold (OFL, ver `fonts/OFL.txt`), métrica do Calibri.
 - `build.py`: renderiza com Playwright Chromium (`page.pdf`, A4, texto selecionável, fontes embutidas, links clicáveis) e grava os metadados (Title, Author, Subject, Keywords, Lang) via PyPDF2.
 

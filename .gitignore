@@ -43,3 +43,6 @@ Thumbs.db
 # Angular build output (deploy copy lives in /docs)
 /dist
 /.angular
+
+# Estudo de carreira: documentos pessoais (CPF, contratos). Nunca versionar.
+/carreira

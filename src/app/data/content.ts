@@ -64,8 +64,8 @@ export const SEO = {
       en: 'Gustavo Martins Gripaldi | Data Engineer & Full Stack Developer',
     } as L,
     description: {
-      pt: 'Gustavo Martins Gripaldi, engenheiro de dados e dev full stack em Brasília: Snowflake, Fabric, Power BI, Python e Angular. Cofundador da Grovic Data.',
-      en: 'Gustavo Martins Gripaldi, data engineer and full stack developer in Brasília, Brazil: Snowflake, Fabric, Power BI, Python, Angular. Co-founder of Grovic Data.',
+      pt: 'Gustavo Martins Gripaldi, engenheiro de dados em Brasília: Snowflake, Microsoft Fabric, Python, SQL e IA aplicada. Pós em AI Scientist (FIAP).',
+      en: 'Gustavo Martins Gripaldi, data engineer in Brasília, Brazil: Snowflake, Microsoft Fabric, Python, SQL and applied AI. AI Scientist grad student (FIAP).',
     } as L,
   },
 };
@@ -87,8 +87,8 @@ export const UI = {
   hero: {
     eyebrow: { pt: 'Engenharia de Dados & Full Stack · Brasília, DF', en: 'Data Engineering & Full Stack · Brasília, Brazil' },
     lead: {
-      pt: 'Engenheiro de dados e desenvolvedor full stack. Construo lakehouses no Microsoft Fabric, pipelines ETL que caem de 4 horas para 1, dashboards em Power BI e os produtos que rodam em cima disso. Cofundador da Grovic Data.',
-      en: 'Data engineer and full stack developer. I build Microsoft Fabric lakehouses, ETL pipelines cut from 4 hours to 1, Power BI dashboards and the products that run on top of them. Co-founder of Grovic Data.',
+      pt: 'Engenheiro de dados e desenvolvedor full stack. Migro a plataforma de dados da Brasal do Microsoft Fabric para o Snowflake, com IA consultando os dados por Semantic Views e MCP. Antes, construí lakehouses e pipelines ETL que caíram de 4 horas para 1. Cofundador da Grovic Data.',
+      en: 'Data engineer and full stack developer. I am moving Brasal’s data platform from Microsoft Fabric to Snowflake, with AI querying the data through Semantic Views and MCP. Before that, I built lakehouses and ETL pipelines cut from 4 hours to 1. Co-founder of Grovic Data.',
     },
     ctaProjects: { pt: 'Ver projetos', en: 'See projects' },
     ctaContact: { pt: 'Falar comigo', en: 'Get in touch' },
@@ -105,7 +105,8 @@ export const UI = {
     { value: { pt: '20+', en: '20+' }, label: { pt: 'projetos publicados', en: 'shipped projects' } },
   ],
   now: [
-    { org: 'Brasal Participações', role: { pt: 'Assistente de Engenharia de Dados', en: 'Data Engineering Assistant' }, meta: 'Snowflake · SQL · PySpark · Power BI' },
+    { org: 'Brasal Participações', role: { pt: 'Assistente de Engenharia de Dados', en: 'Data Engineering Assistant' }, meta: 'Snowflake · Iceberg · Snowpark · MCP' },
+    { org: 'FIAP', role: { pt: 'Pós em AI Scientist', en: 'AI Scientist grad program' }, meta: 'ML · Deep Learning · GenAI · MLOps' },
     { org: 'Grovic Data', role: { pt: 'Cofundador', en: 'Co-founder' }, meta: 'Valerium · ProntuSMART' },
     { org: 'G2 Boost', role: { pt: 'Release v0.9.3', en: 'Release v0.9.3' }, meta: 'Windows · Rust + React' },
   ],
@@ -147,11 +148,11 @@ export const UI = {
     title: { pt: 'Entre o dado bruto e o produto final.', en: 'Between raw data and the finished product.' },
     body: {
       pt: [
-        'Sou Gustavo Martins Gripaldi, engenheiro de dados e desenvolvedor full stack em Brasília. Estudo Engenharia da Computação no IESB e atuo como Assistente de Engenharia de Dados na Brasal, onde arquiteto lakehouses no Microsoft Fabric sob a arquitetura Medallion e automatizo cargas de ERP SAP.',
+        'Sou Gustavo Martins Gripaldi, engenheiro de dados e desenvolvedor full stack em Brasília. Sou bacharel em Engenharia de Computação pelo IESB, pós-graduando em AI Scientist na FIAP e Assistente de Engenharia de Dados na Brasal, onde atuo na migração da plataforma de dados do Microsoft Fabric para o Snowflake.',
         'Antes dos dados, construí software: na PGFN entreguei uma plataforma de repositório digital em 8 meses, gerando R$ 1 milhão de economia. Hoje junto os dois mundos: pipelines, modelagem dimensional e Power BI de um lado; Angular, Python, Java e apps desktop do outro.',
       ],
       en: [
-        'I’m Gustavo Martins Gripaldi, a data engineer and full stack developer based in Brasília, Brazil. I study Computer Engineering at IESB and work as a Data Engineering Assistant at Brasal, where I architect Microsoft Fabric lakehouses following the Medallion architecture and automate SAP ERP loads.',
+        'I’m Gustavo Martins Gripaldi, a data engineer and full stack developer based in Brasília, Brazil. I hold a B.Sc. in Computer Engineering from IESB, I’m a graduate student in AI Scientist at FIAP, and I work as a Data Engineering Assistant at Brasal, where I help move the data platform from Microsoft Fabric to Snowflake.',
         'Before data, I built software: at PGFN (Brazil’s National Treasury Attorney’s Office) I shipped a digital repository platform in 8 months, saving R$ 1 million. Today I combine both worlds: pipelines, dimensional modeling and Power BI on one side; Angular, Python, Java and desktop apps on the other.',
       ],
     },
@@ -171,8 +172,8 @@ export const UI = {
     eyebrow: { pt: '07 · Contato', en: '07 · Contact' },
     title: { pt: 'Vamos conversar.', en: 'Let’s talk.' },
     lead: {
-      pt: 'Aberto a oportunidades em engenharia de dados, BI e desenvolvimento full stack, presencial em Brasília ou remoto.',
-      en: 'Open to data engineering, BI and full stack roles, on-site in Brasília or remote.',
+      pt: 'Aberto a vagas em engenharia de dados, IA aplicada e BI: João Pessoa (presencial, híbrido ou remoto), Brasília (híbrido ou remoto) e remoto em todo o Brasil.',
+      en: 'Open to data engineering, applied AI and BI roles: João Pessoa (on-site, hybrid or remote), Brasília (hybrid or remote) and remote anywhere in Brazil.',
     },
     copy: { pt: 'Copiar e-mail', en: 'Copy e-mail' },
     copied: { pt: 'E-mail copiado', en: 'E-mail copied' },
@@ -212,41 +213,21 @@ export const EXPERIENCE = [
     place: { pt: 'Remoto', en: 'Remote' },
     bullets: {
       pt: [
-        'Cofundei a Grovic Data, empresa de inteligência operacional (dados, IA e automação) com conformidade à LGPD.',
-        'Construí o ProntuSMART, prontuário eletrônico em produção para a Clínica Escola de Fisioterapia da UCB.',
-        'Desenvolvo o Valerium, plataforma white-label multi-tenant de gestão empresarial (finanças, CRM, agendamento, contratos e IA).',
+        'Atuo na migração da plataforma de dados do Microsoft Fabric e do Azure Synapse para o Snowflake: arquitetura Medallion com Dynamic Iceberg Tables, task graphs e a conta inteira como código no Git.',
+        'Reescrevi ingestões de APIs REST e SOAP como stored procedures em Snowpark Python com carga incremental: o Agidesk caiu de 1h05 para 29 min, com 56% menos créditos, e o LG (RH) de 3h55 para 23 min nos dias úteis.',
+        'Publiquei Semantic Views e 6 servidores MCP no Snowflake para o Claude e agentes de IA consultarem indicadores governados, com mascaramento de dados pessoais.',
+        'Estruturei governança e FinOps: RBAC por projeto, masking policies por tag, guia LGPD aplicado à conta e painel de custo por projeto.',
+        'No Fabric e no Synapse, construí lakehouses Medallion com Star Schema e reduzi cargas do ERP SAP ECC de 4 horas para 1 hora com Pentaho e Python.',
       ],
       en: [
-        'Co-founded Grovic Data, an operational-intelligence company (data, AI and automation), LGPD-compliant.',
-        'Built ProntuSMART, an electronic health record in production for UCB’s physiotherapy teaching clinic.',
-        'Building Valerium, a multi-tenant white-label business management platform (finance, CRM, scheduling, contracts and AI).',
+        'Working on moving the data platform from Microsoft Fabric and Azure Synapse to Snowflake: Medallion architecture on Dynamic Iceberg Tables, task graphs and the whole account as code in Git.',
+        'Rewrote REST and SOAP API ingestion as Snowpark Python stored procedures with incremental loads: Agidesk dropped from 1h05 to 29 min with 56% fewer credits, and LG (HR) from 3h55 to 23 min on weekdays.',
+        'Shipped Semantic Views and 6 Snowflake MCP servers so Claude and AI agents query governed metrics, with personal data masked.',
+        'Set up governance and FinOps: per-project RBAC, tag-based masking policies, an LGPD guide applied to the account and a cost dashboard per project.',
+        'On Fabric and Synapse, built Medallion lakehouses with Star Schema and cut SAP ECC ERP loads from 4 hours to 1 hour with Pentaho and Python.',
       ],
     },
-    stack: ['Next.js', 'Angular', 'FastAPI', 'Supabase', 'MongoDB'],
-  },
-  {
-    org: 'Brasal Participações',
-    logo: '/img/logos/brasal.webp',
-    role: { pt: 'Assistente de Engenharia de Dados', en: 'Data Engineering Assistant' },
-    period: { pt: 'Set 2025 – Atual', en: 'Sep 2025 – Present' },
-    place: { pt: 'Brasília, DF', en: 'Brasília, Brazil' },
-    bullets: {
-      pt: [
-        'Otimizei pipelines no Pentaho Data Integration e rotinas em Python sobre APIs do ERP SAP ECC, reduzindo cargas pesadas de 4 horas para 1 hora.',
-        'Arquitetei lakehouses no Microsoft Fabric e Azure Synapse (Medallion + Star Schema), integrando SQL Server, Oracle, MySQL e APIs no OneLake.',
-        'Automatizei a ingestão dos relatórios da plataforma SULTS no Power BI: 100% da exportação manual eliminada e +40% de agilidade na decisão.',
-        'Estruturei painéis de performance comercial com DAX avançado: recebimentos futuros, carteira líquida e comissões em tempo real.',
-        'Reduzi em 50% os chamados atrasados e a reabertura de ordens de serviço com governança de demandas via Jira e Agidesk; defini diretrizes de governança de dados (LGPD, DataOps, Data Quality, Data Owners).',
-      ],
-      en: [
-        'Optimized Pentaho Data Integration pipelines and Python routines over SAP ECC ERP APIs, cutting heavy loads from 4 hours to 1 hour.',
-        'Architected Microsoft Fabric and Azure Synapse lakehouses (Medallion + Star Schema), integrating SQL Server, Oracle, MySQL and APIs into OneLake.',
-        'Automated SULTS report ingestion into Power BI: 100% of weekly manual exports eliminated, +40% decision agility.',
-        'Built sales-performance dashboards with advanced DAX: future receivables, net portfolio and commission rules in real time.',
-        'Cut overdue tickets and work-order reopen rate by 50% through demand governance in Jira and Agidesk; set data-governance guidelines (LGPD, DataOps, Data Quality, Data Owners).',
-      ],
-    },
-    stack: ['Snowflake', 'SQL', 'PySpark', 'Microsoft Fabric', 'Pentaho', 'Azure Synapse', 'Power BI', 'DAX', 'SAP ECC'],
+    stack: ['Snowflake', 'Apache Iceberg', 'Snowpark', 'SQL', 'MCP', 'Microsoft Fabric', 'PySpark', 'Azure Synapse', 'Power BI', 'SAP ECC'],
     awards: [
       {
         img: '/img/awards/brasal-agente-top-2026',
@@ -347,14 +328,24 @@ export const LANGUAGES = [
   { name: { pt: 'Espanhol', en: 'Spanish' }, level: { pt: 'Básico', en: 'Basic' } },
 ];
 
-export const EDUCATION = {
-  degree: { pt: 'Bacharelado em Engenharia da Computação', en: 'B.Sc. in Computer Engineering' },
-  school: 'Instituto de Educação Superior de Brasília (IESB)',
-  logo: '/img/logos/iesb.webp',
-  url: 'https://www.iesb.br',
-  period: { pt: 'Mar 2023 – Dez 2026 (em andamento)', en: 'Mar 2023 – Dec 2026 (in progress)' },
-  note: { pt: 'Monitor de Algoritmos e Programação de Computadores (APC I).', en: 'Teaching assistant for Algorithms and Computer Programming (APC I).' },
-};
+export const EDUCATION = [
+  {
+    degree: { pt: 'Pós-graduação em AI Scientist (Ciência de Dados e Modelagem de IA)', en: 'Graduate program in AI Scientist (Data Science and AI Modeling)' },
+    school: 'FIAP',
+    logo: '',
+    url: 'https://postech.fiap.com.br/curso/ai-scientist/',
+    period: { pt: 'Dez 2026 – Jan 2028 (em andamento)', en: 'Dec 2026 – Jan 2028 (in progress)' },
+    note: { pt: 'Lato sensu, 360 h: Machine Learning, Deep Learning, NLP, IA generativa (LLMs, RAG, agentes) e MLOps.', en: 'Lato sensu, 360 h: Machine Learning, Deep Learning, NLP, generative AI (LLMs, RAG, agents) and MLOps.' },
+  },
+  {
+    degree: { pt: 'Bacharelado em Engenharia de Computação', en: 'B.Sc. in Computer Engineering' },
+    school: 'Instituto de Educação Superior de Brasília (IESB)',
+    logo: '/img/logos/iesb.webp',
+    url: 'https://www.iesb.br',
+    period: { pt: 'Mar 2023 – Dez 2026', en: 'Mar 2023 – Dec 2026' },
+    note: { pt: 'TCC aprovado: Routify, roteamento preditivo com XGBoost. Monitor de Algoritmos e Programação de Computadores (APC I).', en: 'Approved capstone: Routify, predictive routing with XGBoost. Teaching assistant for Algorithms and Computer Programming (APC I).' },
+  },
+];
 
 /** Writing and third-party mentions (links only, no embeds: LinkedIn widgets are heavy). */
 export const MEDIA = [
@@ -375,10 +366,9 @@ export const MEDIA = [
 ];
 
 export const CERTS = [
+  { name: 'Google Data Analytics Professional Certificate', issuer: 'Google', year: '2026', url: 'https://www.coursera.org/account/accomplishments/professional-cert/P6OB1DH8NRQG' },
   { name: 'AI Skills Fest 2026', issuer: 'Microsoft', year: '2026', url: 'https://www.credly.com/badges/8001e6ec-67ca-427e-bb84-cf1097341025/linked_in_profile' },
   { name: 'SAP Analytics Cloud: Data Connections & Performance', issuer: 'SAP', year: '2026', url: 'https://badger.learning.sap.com/verify/xytih-luvup-nipyd-negoc-fofic' },
-  { name: 'Ask Questions to Make Data-Driven Decisions', issuer: 'Google', year: '2026', url: 'https://www.coursera.org/account/accomplishments/verify/4MUK6I6H8OF6' },
-  { name: 'Foundations: Data, Data, Everywhere', issuer: 'Google', year: '2026', url: 'https://www.coursera.org/account/accomplishments/verify/UW3IAVYE62WR' },
   { name: 'Formação Python Fundamentals', issuer: 'DIO', year: '2026', url: 'https://www.dio.me/certificate/1HLDDOYX/share' },
   { name: 'Dynamics 365 CRM & Power Platform', issuer: 'Smart Consulting', year: '2025', url: 'https://www.linkedin.com/in/g2martins/details/certifications/' },
   { name: 'Formação Angular Developer', issuer: 'DIO', year: '2024', url: 'https://www.dio.me/certificate/W9DVXIFM/share' },

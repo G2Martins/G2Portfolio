@@ -2,7 +2,7 @@
 
 > **Spec viva.** Porta de entrada lida pelo agente toda sessão. Não duplica o [README.md](README.md), **aponta** pra ele. Atualize quando uma regra, comando, módulo ou armadilha mudar.
 >
-> **Última revisão:** 2026-11-10
+> **Última revisão:** 2026-12-05
 > **Rodar, estrutura, SEO e deploy em detalhe:** [README.md](README.md)
 
 ---
@@ -28,7 +28,7 @@ npm run indexnow     # depois do deploy no ar: avisa Bing/Yandex (IndexNow) de t
 
 | Caminho | Responsabilidade |
 | --- | --- |
-| `src/app/data/content.ts` | Fonte única de textos: pessoa, SEO, UI (PT/EN), experiência, skills, formação, certificados, G2 Boost |
+| `src/app/data/content.ts` | Fonte única de textos: pessoa, SEO, UI (PT/EN), experiência, skills, formação (lista `EDUCATION`: pós FIAP e graduação IESB), certificados, G2 Boost |
 | `src/app/data/projects.ts` | Catálogo de projetos (slug, textos PT/EN, stack, links, imagens) |
 | `src/app/pages/home.*` | Home: hero, card "Agora", G2 Boost, Grovic, projetos (filtro), experiência, sobre, formação, contato |
 | `src/app/pages/project.*` | Página de cada projeto, JSON-LD (SoftwareApplication/SourceCode/WebApplication) |
@@ -51,6 +51,7 @@ npm run indexnow     # depois do deploy no ar: avisa Bing/Yandex (IndexNow) de t
 - **Animação só `transform`/`opacity`**, respeitando `prefers-reduced-motion`; conteúdo visível sem JS (gate `.js` em `styles.css`).
 - **Design = linguagem Valerium** (`G:\1. Projetos\6. Grovic Data\Valerium-Portal` é a referência): papel quente, acento `#003ADD`, eyebrow mono, cards "well", out-expo.
 - **Antes de publicar:** `npm run build:pages` e `npm run check` verdes. `docs/` é saída de build: nunca editar à mão (por isso não existe pasta `Docs/`, colide no Windows).
+- **`carreira/` nunca vai para o Git nem para `docs/`:** estudo de carreira com documentos pessoais (CPF, contratos, histórico). Está no `.gitignore`.
 - **Docs vivas:** mudou comportamento, atualiza README e este arquivo no mesmo commit.
 
 ## 5. Segurança
@@ -63,6 +64,7 @@ npm run indexnow     # depois do deploy no ar: avisa Bing/Yandex (IndexNow) de t
 
 - **`cpSync` do Node 22 sai com código 127 em silêncio** no caminho com "Programação". `pages.ts` usa `fs/promises` `cp`.
 - **EBUSY no `build:pages`:** algum shell ou servidor local com cwd dentro de `docs/`. Fechar antes.
+- **Build na VM Linux do Cowork dá `Bus error`:** os binários nativos (lightningcss, Tailwind oxide, rollup) caem no mount do Windows e numa cópia local. Buildar no Windows ou num container Linux com `npm ci` próprio.
 - **Python com caminho não-ASCII via argumento** chega corrompido. Rodar de dentro da pasta, com caminho relativo, ou caminho literal no próprio script.
 - **Hidratação incremental foi rejeitada** aqui: quebra o scroll para âncora (`/#projetos`) vindo das páginas de projeto.
 - **Lighthouse local:** o Kaspersky injeta um script bloqueante; usar `--blocked-url-patterns="*kaspersky-labs.com*"`.

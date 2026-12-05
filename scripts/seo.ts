@@ -140,7 +140,7 @@ ${t(UI.about.languages)}: ${LANGUAGES.map((x) => `${t(x.name)} (${t(x.level)})`)
 
 ## ${t(UI.education.title)}
 
-- ${t(EDUCATION.degree)}, ${EDUCATION.school}, ${t(EDUCATION.period)}. ${t(EDUCATION.note)}
+${EDUCATION.map((e) => `- ${t(e.degree)}, ${e.school}, ${t(e.period)}. ${t(e.note)}`).join('\n')}
 ${CERTS.map((c) => `- ${c.name}, ${c.issuer} (${c.year}): ${c.url}`).join('\n')}
 `;
 };
