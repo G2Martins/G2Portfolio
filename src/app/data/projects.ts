@@ -143,7 +143,7 @@ export const PROJECTS: Project[] = [
     stack: ['Angular', 'Tailwind CSS', 'FastAPI', 'Python', 'MongoDB', 'JWT'],
     role: { pt: 'Cofundador (full stack)', en: 'Co-founder (full stack)' },
     links: { site: 'https://prontusmart.grovicdata.com', repo: 'https://github.com/G2Martins/ProntuSmart', more: [{ label: 'grovicdata.com/prontusmart', url: 'https://grovicdata.com/prontusmart.html' }, { label: 'Journal of Health Informatics', url: 'https://doi.org/10.59681/2175-4411.v18.iEspecial.2026.1859' }] },
-    images: ['prontusmart', 'prontusmart-2', 'prontusmart-3', 'prontusmart-4', 'prontusmart-5'],
+    images: ['prontusmart-interfaces', 'prontusmart', 'prontusmart-2', 'prontusmart-3', 'prontusmart-4', 'prontusmart-5'],
     publication: {
       title: {
         pt: 'ProntuSmart: desenvolvimento e apresentação de prontuário eletrônico para estruturação do planejamento terapêutico em reabilitação baseado no método SMART',
