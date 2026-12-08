@@ -26,6 +26,7 @@ export const PERSON = {
   whatsapp: 'https://wa.me/5561995008118',
   linkedin: 'https://www.linkedin.com/in/g2martins/',
   github: 'https://github.com/G2Martins',
+  orcid: 'https://orcid.org/0009-0008-4417-9512',
   city: 'Brasília',
   region: 'DF',
   country: 'BR',
@@ -199,6 +200,9 @@ export const UI = {
     prev: { pt: 'Anterior', en: 'Previous' },
     next: { pt: 'Próximo', en: 'Next' },
     private: { pt: 'Código-fonte privado', en: 'Private source code' },
+    publication: { pt: 'Publicação científica', en: 'Scientific publication' },
+    read: { pt: 'Ler o artigo', en: 'Read the paper' },
+    published: { pt: 'Publicado em', en: 'Published' },
     video: { pt: 'Vídeo demo', en: 'Demo video' },
   },
 };
@@ -349,6 +353,16 @@ export const EDUCATION = [
 
 /** Writing and third-party mentions (links only, no embeds: LinkedIn widgets are heavy). */
 export const MEDIA = [
+  {
+    kind: { pt: 'Artigo científico', en: 'Scientific paper' } as L,
+    title: {
+      pt: 'ProntuSmart: prontuário eletrônico para planejamento terapêutico em reabilitação baseado no método SMART',
+      en: 'ProntuSmart: an electronic health record for SMART-based therapeutic planning in rehabilitation (in Portuguese)',
+    } as L,
+    source: 'Journal of Health Informatics · CBIS 2026',
+    date: { pt: 'nov 2026', en: 'Nov 2026' } as L,
+    url: 'https://doi.org/10.59681/2175-4411.v18.iEspecial.2026.1859',
+  },
   {
     kind: { pt: 'Artigo', en: 'Article' } as L,
     title: { pt: 'Motivos para escolher o Microsoft Fabric como sua ferramenta de ETL em 2026', en: 'Why choose Microsoft Fabric as your ETL tool in 2026 (in Portuguese)' } as L,

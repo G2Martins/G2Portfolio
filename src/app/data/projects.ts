@@ -17,6 +17,17 @@ export interface Project {
   role: L;
   links: { site?: string; repo?: string; download?: string; video?: string; more?: { label: string; url: string }[] };
   images: string[];
+  /** Peer-reviewed article about the project (rendered as a citation card + ScholarlyArticle JSON-LD). */
+  publication?: {
+    title: L;
+    journal: string;
+    issn: string;
+    issue: L;
+    date: string;
+    doi: string;
+    url: string;
+    authors: { name: string; orcid: string }[];
+  };
 }
 
 export const CATEGORIES: Record<Category, L> = {
@@ -117,20 +128,45 @@ export const PROJECTS: Project[] = [
       pt: [
         'Primeiro produto da Grovic Data: nasceu para atender uma cliente real, a Clínica Escola de Fisioterapia da Universidade Católica de Brasília. Gerencia o fluxo clínico de pacientes com metas SMART, acompanhamento de evolução e dashboards analíticos.',
         'Controle de acesso por perfil (administrador, docente e estagiário), autenticação JWT e backend FastAPI sobre MongoDB, com frontend Angular + Tailwind CSS.',
+        'O desenvolvimento e a apresentação do sistema viraram artigo revisado por pares (double blind) no Journal of Health Informatics, publicado nos anais do XXI Congresso Brasileiro de Informática em Saúde (CBIS 2026), em coautoria com a equipe de fisioterapia da UCB.',
       ],
       en: [
         'Grovic Data’s first product, born to serve a real client: the physiotherapy teaching clinic at the Catholic University of Brasília (UCB). It manages the clinical patient flow with SMART goals, progress tracking and analytics dashboards.',
         'Role-based access (admin, professor, intern), JWT authentication and a FastAPI backend on MongoDB, with an Angular + Tailwind CSS frontend.',
+        'Building and presenting the system became a double-blind peer-reviewed paper in the Journal of Health Informatics, published in the proceedings of the 21st Brazilian Congress of Health Informatics (CBIS 2026), co-authored with the UCB physiotherapy team.',
       ],
     },
     highlights: {
-      pt: ['Em produção para clínica escola real', 'RBAC: administrador, docente e estagiário', 'Metas SMART e rastreamento de evolução do paciente', 'Dashboards de progresso por meta'],
-      en: ['In production for a real teaching clinic', 'RBAC: admin, professor and intern', 'SMART goals and patient progress tracking', 'Per-goal progress dashboards'],
+      pt: ['Em produção para clínica escola real', 'Artigo revisado por pares no Journal of Health Informatics (CBIS 2026)', 'RBAC: administrador, docente e estagiário', 'Metas SMART e rastreamento de evolução do paciente', 'Dashboards de progresso por meta'],
+      en: ['In production for a real teaching clinic', 'Peer-reviewed paper in the Journal of Health Informatics (CBIS 2026)', 'RBAC: admin, professor and intern', 'SMART goals and patient progress tracking', 'Per-goal progress dashboards'],
     },
     stack: ['Angular', 'Tailwind CSS', 'FastAPI', 'Python', 'MongoDB', 'JWT'],
     role: { pt: 'Cofundador (full stack)', en: 'Co-founder (full stack)' },
-    links: { site: 'https://prontusmart.grovicdata.com', repo: 'https://github.com/G2Martins/ProntuSmart', more: [{ label: 'grovicdata.com/prontusmart', url: 'https://grovicdata.com/prontusmart.html' }] },
-    images: ['prontusmart'],
+    links: { site: 'https://prontusmart.grovicdata.com', repo: 'https://github.com/G2Martins/ProntuSmart', more: [{ label: 'grovicdata.com/prontusmart', url: 'https://grovicdata.com/prontusmart.html' }, { label: 'Journal of Health Informatics', url: 'https://doi.org/10.59681/2175-4411.v18.iEspecial.2026.1859' }] },
+    images: ['prontusmart', 'prontusmart-2', 'prontusmart-3', 'prontusmart-4', 'prontusmart-5'],
+    publication: {
+      title: {
+        pt: 'ProntuSmart: desenvolvimento e apresentação de prontuário eletrônico para estruturação do planejamento terapêutico em reabilitação baseado no método SMART',
+        en: 'ProntuSmart: development and presentation of an electronic health record to structure therapeutic planning in rehabilitation based on the SMART method',
+      },
+      journal: 'Journal of Health Informatics',
+      issn: '2175-4411',
+      issue: { pt: 'v. 18, n. Especial (2026) · CBIS 2026', en: 'Vol. 18, Special Issue (2026) · CBIS 2026' },
+      date: '2026-11-26',
+      doi: '10.59681/2175-4411.v18.iEspecial.2026.1859',
+      url: 'https://jhi.sbis.org.br/jhi-sbis/article/view/1859',
+      authors: [
+        { name: 'Emellyn de Souza Lima', orcid: '0009-0009-5752-1484' },
+        { name: 'Ana Luiza Rocha Oliveira', orcid: '0009-0002-7096-6436' },
+        { name: 'Taynara Camille Valentim', orcid: '0009-0008-2137-338X' },
+        { name: 'Rebeca Vasconcelos Teixeira Cavalcante', orcid: '0009-0001-6572-0565' },
+        { name: 'João Victor Rodrigues Pinto', orcid: '0009-0000-9332-0334' },
+        { name: 'Gustavo Martins Gripaldi', orcid: '0009-0008-4417-9512' },
+        { name: 'Juliana Martins Pinto', orcid: '0000-0003-2617-3308' },
+        { name: 'Ana Clara Gonçalves da Costa', orcid: '0000-0002-4375-8888' },
+        { name: 'Paulo Henrique Ferreira de Araújo Barbosa', orcid: '0000-0003-0306-6868' },
+      ],
+    },
   },
   {
     slug: 'grovic-data',

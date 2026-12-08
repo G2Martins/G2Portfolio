@@ -130,7 +130,7 @@ Stack: ${p.stack.join(', ')}
 
 ${p.description[l].join('\n\n')}
 
-${p.highlights[l].map((h) => `- ${h}`).join('\n')}`).join('\n\n')}
+${p.highlights[l].map((h) => `- ${h}`).join('\n')}${p.publication ? `\n\n${t(UI.project.publication)}: ${p.publication.authors.map((a) => a.name).join(', ')}. ${p.publication.title[l]}. ${p.publication.journal}, ${t(p.publication.issue)}, ${p.publication.date.slice(0, 4)}. DOI: https://doi.org/${p.publication.doi}` : ''}`).join('\n\n')}
 
 ## ${l === 'pt' ? 'Competências' : 'Skills'}
 

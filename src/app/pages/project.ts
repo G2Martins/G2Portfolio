@@ -14,6 +14,26 @@ function metaDescription(summary: string, byline: string) {
   return summary.length <= 160 ? summary : `${summary.slice(0, 157).replace(/\s+\S*$/, '')}…`;
 }
 
+function articleNode(a: NonNullable<Project['publication']>) {
+  return {
+    '@type': 'ScholarlyArticle',
+    '@id': `https://doi.org/${a.doi}`,
+    headline: a.title.pt,
+    alternativeHeadline: a.title.en,
+    inLanguage: 'pt-BR',
+    datePublished: a.date,
+    url: a.url,
+    sameAs: `https://doi.org/${a.doi}`,
+    identifier: { '@type': 'PropertyValue', propertyID: 'DOI', value: a.doi },
+    isPartOf: { '@type': 'Periodical', name: a.journal, issn: a.issn },
+    author: a.authors.map((x) =>
+      x.name === PERSON.name
+        ? { '@id': `${SITE_URL}/#person` }
+        : { '@type': 'Person', name: x.name, sameAs: `https://orcid.org/${x.orcid}` },
+    ),
+  };
+}
+
 function projectNode(p: Project, lang: Lang) {
   const url = SITE_URL + projectPath(lang, p.slug);
   const base = {
@@ -29,6 +49,7 @@ function projectNode(p: Project, lang: Lang) {
     creator: { '@id': `${SITE_URL}/#person` },
     ...(p.group === 'grovic' ? { publisher: { '@id': 'https://grovicdata.com/#organization' } } : {}),
     ...(p.links.site ? { sameAs: p.links.site } : {}),
+    ...(p.publication ? { subjectOf: articleNode(p.publication) } : {}),
   };
   if (p.slug === 'g2-boost') {
     return {
@@ -68,6 +89,8 @@ export class ProjectPage {
   protected readonly boost = G2BOOST;
   protected readonly asset = g2boostAsset;
   protected readonly projectPath = projectPath;
+  protected readonly fmtDate = (iso: string, lang: Lang) =>
+    new Date(`${iso}T12:00:00Z`).toLocaleDateString(lang === 'pt' ? 'pt-BR' : 'en-US', { day: 'numeric', month: 'short', year: 'numeric', timeZone: 'UTC' });
 
   protected index = computed(() => PROJECTS.findIndex((p) => p.slug === this.slug()));
   protected p = computed(() => PROJECTS[this.index()]);
