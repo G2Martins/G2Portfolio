@@ -57,6 +57,7 @@ Jan 2021 – Dez 2022 · João Pessoa, PB
 
 ## Publicações e na mídia
 
+- [ProntuSmart: prontuário eletrônico para planejamento terapêutico em reabilitação baseado no método SMART](https://doi.org/10.59681/2175-4411.v18.iEspecial.2026.1859) (Artigo científico, Journal of Health Informatics · CBIS 2026, nov 2026)
 - [Motivos para escolher o Microsoft Fabric como sua ferramenta de ETL em 2026](https://www.linkedin.com/pulse/motivos-para-escolher-o-microsoft-fabric-como-sua-de-gustavo-l8ckf/) (Artigo, LinkedIn, jan 2026)
 - [Keyrus e Brasal iniciam projeto de dados e IA no Snowflake (SnowDay Brasília)](https://www.linkedin.com/posts/keyrusbrasil-brasal-snowflake-ugcPost-7519040018246701056-Wqxd/) (Na mídia, Keyrus Brasil · LinkedIn, out 2026)
 
@@ -106,10 +107,15 @@ Primeiro produto da Grovic Data: nasceu para atender uma cliente real, a Clínic
 
 Controle de acesso por perfil (administrador, docente e estagiário), autenticação JWT e backend FastAPI sobre MongoDB, com frontend Angular + Tailwind CSS.
 
+O desenvolvimento e a apresentação do sistema viraram artigo revisado por pares (double blind) no Journal of Health Informatics, publicado nos anais do XXI Congresso Brasileiro de Informática em Saúde (CBIS 2026), em coautoria com a equipe de fisioterapia da UCB.
+
 - Em produção para clínica escola real
+- Artigo revisado por pares no Journal of Health Informatics (CBIS 2026)
 - RBAC: administrador, docente e estagiário
 - Metas SMART e rastreamento de evolução do paciente
 - Dashboards de progresso por meta
+
+Publicação científica: Emellyn de Souza Lima, Ana Luiza Rocha Oliveira, Taynara Camille Valentim, Rebeca Vasconcelos Teixeira Cavalcante, João Victor Rodrigues Pinto, Gustavo Martins Gripaldi, Juliana Martins Pinto, Ana Clara Gonçalves da Costa, Paulo Henrique Ferreira de Araújo Barbosa. ProntuSmart: desenvolvimento e apresentação de prontuário eletrônico para estruturação do planejamento terapêutico em reabilitação baseado no método SMART. Journal of Health Informatics, v. 18, n. Especial (2026) · CBIS 2026, 2026. DOI: https://doi.org/10.59681/2175-4411.v18.iEspecial.2026.1859
 
 ### grovicdata.com (2026) · Full Stack
 URL: https://g2portfolio.grovicdata.com/projetos/grovic-data/
@@ -488,6 +494,7 @@ Jan 2021 – Dec 2022 · João Pessoa, Brazil
 
 ## Writing & media
 
+- [ProntuSmart: an electronic health record for SMART-based therapeutic planning in rehabilitation (in Portuguese)](https://doi.org/10.59681/2175-4411.v18.iEspecial.2026.1859) (Scientific paper, Journal of Health Informatics · CBIS 2026, Nov 2026)
 - [Why choose Microsoft Fabric as your ETL tool in 2026 (in Portuguese)](https://www.linkedin.com/pulse/motivos-para-escolher-o-microsoft-fabric-como-sua-de-gustavo-l8ckf/) (Article, LinkedIn, Jan 2026)
 - [Keyrus and Brasal kick off a data and AI project on Snowflake (SnowDay Brasília)](https://www.linkedin.com/posts/keyrusbrasil-brasal-snowflake-ugcPost-7519040018246701056-Wqxd/) (In the media, Keyrus Brasil · LinkedIn, Oct 2026)
 
@@ -537,10 +544,15 @@ Grovic Data’s first product, born to serve a real client: the physiotherapy te
 
 Role-based access (admin, professor, intern), JWT authentication and a FastAPI backend on MongoDB, with an Angular + Tailwind CSS frontend.
 
+Building and presenting the system became a double-blind peer-reviewed paper in the Journal of Health Informatics, published in the proceedings of the 21st Brazilian Congress of Health Informatics (CBIS 2026), co-authored with the UCB physiotherapy team.
+
 - In production for a real teaching clinic
+- Peer-reviewed paper in the Journal of Health Informatics (CBIS 2026)
 - RBAC: admin, professor and intern
 - SMART goals and patient progress tracking
 - Per-goal progress dashboards
+
+Scientific publication: Emellyn de Souza Lima, Ana Luiza Rocha Oliveira, Taynara Camille Valentim, Rebeca Vasconcelos Teixeira Cavalcante, João Victor Rodrigues Pinto, Gustavo Martins Gripaldi, Juliana Martins Pinto, Ana Clara Gonçalves da Costa, Paulo Henrique Ferreira de Araújo Barbosa. ProntuSmart: development and presentation of an electronic health record to structure therapeutic planning in rehabilitation based on the SMART method. Journal of Health Informatics, Vol. 18, Special Issue (2026) · CBIS 2026, 2026. DOI: https://doi.org/10.59681/2175-4411.v18.iEspecial.2026.1859
 
 ### grovicdata.com (2026) · Full Stack
 URL: https://g2portfolio.grovicdata.com/en/projects/grovic-data/

@@ -2,7 +2,7 @@
 
 > **Spec viva.** Porta de entrada lida pelo agente toda sessão. Não duplica o [README.md](README.md), **aponta** pra ele. Atualize quando uma regra, comando, módulo ou armadilha mudar.
 >
-> **Última revisão:** 2026-12-05
+> **Última revisão:** 2026-12-08
 > **Rodar, estrutura, SEO e deploy em detalhe:** [README.md](README.md)
 
 ---
@@ -29,7 +29,7 @@ npm run indexnow     # depois do deploy no ar: avisa Bing/Yandex (IndexNow) de t
 | Caminho | Responsabilidade |
 | --- | --- |
 | `src/app/data/content.ts` | Fonte única de textos: pessoa, SEO, UI (PT/EN), experiência, skills, formação (lista `EDUCATION`: pós FIAP e graduação IESB), certificados, G2 Boost |
-| `src/app/data/projects.ts` | Catálogo de projetos (slug, textos PT/EN, stack, links, imagens) |
+| `src/app/data/projects.ts` | Catálogo de projetos (slug, textos PT/EN, stack, links, imagens, `publication` opcional: artigo científico com autores e DOI) |
 | `src/app/pages/home.*` | Home: hero, card "Agora", G2 Boost, Grovic, projetos (filtro), experiência, sobre, formação, contato |
 | `src/app/pages/project.*` | Página de cada projeto, JSON-LD (SoftwareApplication/SourceCode/WebApplication) |
 | `src/app/shared/seo.ts` | Title, meta, OG, canonical, hreflang, JSON-LD `@graph` (Person, WebSite, Organization) |
@@ -69,4 +69,5 @@ npm run indexnow     # depois do deploy no ar: avisa Bing/Yandex (IndexNow) de t
 - **Hidratação incremental foi rejeitada** aqui: quebra o scroll para âncora (`/#projetos`) vindo das páginas de projeto.
 - **Lighthouse local:** o Kaspersky injeta um script bloqueante; usar `--blocked-url-patterns="*kaspersky-labs.com*"`.
 - **Logo do portfólio = variante do selo "G²" do G2 Boost na paleta do site** (gradiente `#003ADD → #001C80`, "G" em papel). A fonte é `public/favicon.svg`; ícones PNG/ICO e o selo da OG são renderizados dela com Playwright (fundo sem cantos em apple-touch e maskable). O app G2 Boost mantém o laranja original. Na OG, trocar só a região do selo; ao detectar por cor, limitar a busca ao canto (o nome em tinta escura entra na detecção).
+- **Prints de produto sem dados reais.** Os prints `prontusmart-2..5` saíram do app rodando localmente (backend com `mongomock-motor` + seed do repo + pacientes fictícios). Nunca usar print da produção com paciente real.
 - **CV (PT e EN) tem fonte editável em `cv/`** (`template.html` + `pt.json`/`en.json`, fonte Carlito igual ao original do LibreOffice). `cd cv && python -I build.py` gera `public/cv/gustavo-martins-gripaldi-cv.pdf` e `-cv-en.pdf` e checa cargo, ausência de "—", nº de páginas e links. A versão EN do site aponta para o CV em inglês (`cvPath(lang)`). Metadados via PyPDF2 copiando página a página (`clone_reader_document_root` quebra o PDF).

@@ -22,7 +22,7 @@ Requer Node >= 22.18 (os scripts em `scripts/*.ts` rodam com type stripping nati
 | Quero… | Arquivo |
 |---|---|
 | Editar textos, experiência, skills, formação (lista `EDUCATION`), certificações, versão do G2 Boost | `src/app/data/content.ts` |
-| Adicionar/editar projeto | `src/app/data/projects.ts` + capas em `public/img/projects/<slug>-{640,1280}.webp` (16:10) |
+| Adicionar/editar projeto | `src/app/data/projects.ts` + capas em `public/img/projects/<slug>-{640,1280}.webp` (16:10). Artigo publicado sobre o projeto: campo opcional `publication` (card na página, JSON-LD e llms-full.txt) |
 | Trocar o CV | Fonte em `cv/` (`pt.json`/`en.json`); `cd cv && python -I build.py` gera `public/cv/gustavo-martins-gripaldi-cv.pdf` e `-cv-en.pdf` (manter os nomes: estão no sitemap e no llms.txt) |
 | Visual (tokens, cards, animações) | `src/styles.css` |
 | Meta tags / JSON-LD | `src/app/shared/seo.ts` (+ `projectNode` em `pages/project.ts`) |
@@ -37,7 +37,8 @@ Atualizar `G2BOOST` em `content.ts` (versão, data, nomes e tamanhos dos arquivo
 ## SEO
 
 - Cada rota é HTML estático com `title`, `description`, canonical, `hreflang` (pt-BR/en/x-default), Open Graph/Twitter e JSON-LD
-  (`ProfilePage` + `Person` + `Organization` Grovic Data; `SoftwareApplication` para o G2 Boost; `SoftwareSourceCode`/`WebApplication` nos projetos; `BreadcrumbList`).
+  (`ProfilePage` + `Person` + `Organization` Grovic Data; `SoftwareApplication` para o G2 Boost; `SoftwareSourceCode`/`WebApplication` nos projetos; `ScholarlyArticle` em `subjectOf` quando o projeto tem `publication`; `BreadcrumbList`).
+- `Person.sameAs` inclui LinkedIn, GitHub e ORCID.
 - Uma página por projeto (`/projetos/<slug>/` e `/en/projects/<slug>/`).
 - `robots.txt`, `sitemap.xml` (com alternates e imagens), `llms.txt` e `llms-full.txt` (padrão <https://llmstxt.org>).
 - Imagem social: `public/og/gustavo-martins-gripaldi.png` (1200×630).
