@@ -51,8 +51,8 @@ ${pages.flatMap((p) => [urlEntry(p.pt, p, p.images, p.prio), urlEntry(p.en, p, p
 
 // ---------- llms.txt (https://llmstxt.org) ----------
 const intro = {
-  pt: `${PERSON.name} é engenheiro de dados e de IA em Brasília (DF, Brasil), com foco em Snowflake, Python, Azure e MLOps. Atua como Assistente de Engenharia de Dados na Brasal Participações, é cofundador da Grovic Data e criador do G2 Boost. Bacharel em Engenharia de Computação pelo IESB (2026), começa a pós-graduação em AI Scientist na FIAP em março de 2027.`,
-  en: `${PERSON.name} is a data and AI engineer based in Brasília, Brazil, focused on Snowflake, Python, Azure and MLOps. Works as a Data Engineering Assistant at Brasal Participações, co-founded Grovic Data and created G2 Boost. B.Sc. in Computer Engineering from IESB (2026), starting a graduate program in AI Scientist at FIAP in March 2027.`,
+  pt: `${PERSON.name} é engenheiro de dados e de IA em Brasília (DF, Brasil), com foco em Snowflake, Python, Azure e MLOps. Atua como Engenheiro de Dados na Brasal Participações, é cofundador da Grovic Data e criador do G2 Boost. Bacharel em Engenharia de Computação pelo IESB (2026), começa a pós-graduação em AI Scientist na FIAP em março de 2027.`,
+  en: `${PERSON.name} is a data and AI engineer based in Brasília, Brazil, focused on Snowflake, Python, Azure and MLOps. Works as a Data Engineer at Brasal Participações, co-founded Grovic Data and created G2 Boost. B.Sc. in Computer Engineering from IESB (2026), starting a graduate program in AI Scientist at FIAP in March 2027.`,
 };
 
 out(
