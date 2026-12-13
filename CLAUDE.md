@@ -9,7 +9,7 @@
 
 ## 1. O que é
 
-Portfólio pessoal de **Gustavo Martins Gripaldi** (engenheiro de dados e dev full stack, Brasília), no ar em **<https://g2portfolio.grovicdata.com>** (GitHub Pages + CNAME). Objetivo: ranquear em primeiro para "Gustavo Martins Gripaldi" e converter recrutador (CV em PDF, contato, projetos com demo ao vivo). PT-BR (`/`) + EN (`/en`), tema claro e escuro.
+Portfólio pessoal de **Gustavo Martins Gripaldi** (engenheiro de dados e de IA, Brasília), no ar em **<https://g2portfolio.grovicdata.com>** (GitHub Pages + CNAME). Objetivo: ranquear em primeiro para "Gustavo Martins Gripaldi" e converter recrutador (CV em PDF, contato, projetos com demo ao vivo). PT-BR (`/`) + EN (`/en`), tema claro e escuro.
 
 ## 2. Stack + Comandos
 
