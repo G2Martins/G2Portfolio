@@ -2,7 +2,7 @@
 <html lang="pt-BR">
 <head>
   <meta charset="utf-8">
-  <title>Gustavo Martins Gripaldi | Engenheiro de Dados & Desenvolvedor Full Stack</title>
+  <title>Gustavo Martins Gripaldi | Engenheiro de Dados e IA</title>
   <base href="/">
   <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
   <meta name="author" content="Gustavo Martins Gripaldi">
@@ -21,9 +21,14 @@
   <!-- Theme + reveal bootstrap before first paint (no flash). Reveal fallback if JS never boots. -->
   <script>
     (function () {
-      var c = document.documentElement.classList, t = null;
-      try { t = localStorage.getItem('theme'); } catch (e) {}
-      if (t ? t === 'dark' : matchMedia('(prefers-color-scheme: dark)').matches) c.add('dark');
+      // Follows the OS/browser theme on every new visit; the toggle overrides it only for this tab (sessionStorage).
+      var c = document.documentElement.classList, t = null, mq = matchMedia('(prefers-color-scheme: dark)');
+      try { t = sessionStorage.getItem('theme'); localStorage.removeItem('theme'); } catch (e) {}
+      c.toggle('dark', t ? t === 'dark' : mq.matches);
+      mq.addEventListener('change', function (e) {
+        var o = null; try { o = sessionStorage.getItem('theme'); } catch (x) {}
+        if (!o) c.toggle('dark', e.matches);
+      });
       c.add('js');
       setTimeout(function () { if (!c.contains('reveal-ready')) c.add('reveal-all'); }, 3000);
     })();

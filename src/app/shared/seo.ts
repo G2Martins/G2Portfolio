@@ -28,8 +28,8 @@ export function personNode(lang: Lang) {
     alternateName: PERSON.alternateName,
     jobTitle: PERSON.jobTitle[lang],
     description: lang === 'pt'
-      ? 'Engenheiro de dados e desenvolvedor full stack em Brasília, cofundador da Grovic Data e criador do G2 Boost.'
-      : 'Data engineer and full stack developer in Brasília, Brazil; co-founder of Grovic Data and creator of G2 Boost.',
+      ? 'Engenheiro de dados e de IA em Brasília (Snowflake, Python, Azure e MLOps), cofundador da Grovic Data e criador do G2 Boost.'
+      : 'Data and AI engineer in Brasília, Brazil (Snowflake, Python, Azure and MLOps); co-founder of Grovic Data and creator of G2 Boost.',
     url: SITE_URL + '/',
     image: { '@type': 'ImageObject', url: abs(`${PHOTO}.jpg`), width: 600, height: 600, caption: PERSON.name },
     email: `mailto:${PERSON.email}`,

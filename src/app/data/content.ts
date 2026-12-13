@@ -30,7 +30,7 @@ export const PERSON = {
   city: 'Brasília',
   region: 'DF',
   country: 'BR',
-  jobTitle: { pt: 'Engenheiro de Dados & Desenvolvedor Full Stack', en: 'Data Engineer & Full Stack Developer' } as L,
+  jobTitle: { pt: 'Engenheiro de Dados & Engenheiro de IA', en: 'Data Engineer & AI Engineer' } as L,
 };
 
 export const GROVIC = {
@@ -61,12 +61,12 @@ export const g2boostAsset = (file: string) => `https://github.com/G2Martins/G2-B
 export const SEO = {
   home: {
     title: {
-      pt: 'Gustavo Martins Gripaldi | Engenheiro de Dados e Full Stack',
-      en: 'Gustavo Martins Gripaldi | Data Engineer & Full Stack Developer',
+      pt: 'Gustavo Martins Gripaldi | Engenheiro de Dados e IA',
+      en: 'Gustavo Martins Gripaldi | Data Engineer & AI Engineer',
     } as L,
     description: {
-      pt: 'Gustavo Martins Gripaldi, engenheiro de dados em Brasília: Snowflake, Microsoft Fabric, Python, SQL e IA aplicada. Pós em AI Scientist (FIAP).',
-      en: 'Gustavo Martins Gripaldi, data engineer in Brasília, Brazil: Snowflake, Microsoft Fabric, Python, SQL and applied AI. AI Scientist grad student (FIAP).',
+      pt: 'Gustavo Martins Gripaldi, engenheiro de dados e de IA em Brasília: Snowflake, Python, Azure, Microsoft Fabric, SQL e MLOps. Pós em AI Scientist (FIAP).',
+      en: 'Gustavo Martins Gripaldi, data and AI engineer in Brasília, Brazil: Snowflake, Python, Azure, Microsoft Fabric, SQL and MLOps. AI Scientist graduate program (FIAP).',
     } as L,
   },
 };
@@ -86,10 +86,10 @@ export const UI = {
     skip: { pt: 'Pular para o conteúdo', en: 'Skip to content' },
   },
   hero: {
-    eyebrow: { pt: 'Engenharia de Dados & Full Stack · Brasília, DF', en: 'Data Engineering & Full Stack · Brasília, Brazil' },
+    eyebrow: { pt: 'Data Engineer | AI Engineer · Brasília, DF', en: 'Data Engineer | AI Engineer · Brasília, Brazil' },
     lead: {
-      pt: 'Engenheiro de dados e desenvolvedor full stack. Migro a plataforma de dados da Brasal do Microsoft Fabric para o Snowflake, com IA consultando os dados por Semantic Views e MCP. Antes, construí lakehouses e pipelines ETL que caíram de 4 horas para 1. Cofundador da Grovic Data.',
-      en: 'Data engineer and full stack developer. I am moving Brasal’s data platform from Microsoft Fabric to Snowflake, with AI querying the data through Semantic Views and MCP. Before that, I built lakehouses and ETL pipelines cut from 4 hours to 1. Co-founder of Grovic Data.',
+      pt: 'Engenheiro de dados e de IA. Migro a plataforma de dados da Brasal do Microsoft Fabric para o Snowflake, com IA consultando os dados por Semantic Views e MCP. Antes, construí lakehouses e pipelines ETL que caíram de 4 horas para 1. Cofundador da Grovic Data.',
+      en: 'Data and AI engineer. I am moving Brasal’s data platform from Microsoft Fabric to Snowflake, with AI querying the data through Semantic Views and MCP. Before that, I built lakehouses and ETL pipelines cut from 4 hours to 1. Co-founder of Grovic Data.',
     },
     ctaProjects: { pt: 'Ver projetos', en: 'See projects' },
     ctaContact: { pt: 'Falar comigo', en: 'Get in touch' },
@@ -107,7 +107,7 @@ export const UI = {
   ],
   now: [
     { org: 'Brasal Participações', role: { pt: 'Assistente de Engenharia de Dados', en: 'Data Engineering Assistant' }, meta: 'Snowflake · Iceberg · Snowpark · MCP' },
-    { org: 'FIAP', role: { pt: 'Pós em AI Scientist', en: 'AI Scientist grad program' }, meta: 'ML · Deep Learning · GenAI · MLOps' },
+    { org: 'FIAP', role: { pt: 'Pós em AI Scientist · início mar 2027', en: 'AI Scientist graduate program · starts Mar 2027' }, meta: 'ML · Deep Learning · GenAI · MLOps' },
     { org: 'Grovic Data', role: { pt: 'Cofundador', en: 'Co-founder' }, meta: 'Valerium · ProntuSMART' },
     { org: 'G2 Boost', role: { pt: 'Release v0.9.3', en: 'Release v0.9.3' }, meta: 'Windows · Rust + React' },
   ],
@@ -149,11 +149,11 @@ export const UI = {
     title: { pt: 'Entre o dado bruto e o produto final.', en: 'Between raw data and the finished product.' },
     body: {
       pt: [
-        'Sou Gustavo Martins Gripaldi, engenheiro de dados e desenvolvedor full stack em Brasília. Sou bacharel em Engenharia de Computação pelo IESB, pós-graduando em AI Scientist na FIAP e Assistente de Engenharia de Dados na Brasal, onde atuo na migração da plataforma de dados do Microsoft Fabric para o Snowflake.',
+        'Sou Gustavo Martins Gripaldi, engenheiro de dados e de IA em Brasília. Sou bacharel em Engenharia de Computação pelo IESB, começo em março de 2027 a pós-graduação em AI Scientist na FIAP e sou Assistente de Engenharia de Dados na Brasal, onde atuo na migração da plataforma de dados do Microsoft Fabric para o Snowflake.',
         'Antes dos dados, construí software: na PGFN entreguei uma plataforma de repositório digital em 8 meses, gerando R$ 1 milhão de economia. Hoje junto os dois mundos: pipelines, modelagem dimensional e Power BI de um lado; Angular, Python, Java e apps desktop do outro.',
       ],
       en: [
-        'I’m Gustavo Martins Gripaldi, a data engineer and full stack developer based in Brasília, Brazil. I hold a B.Sc. in Computer Engineering from IESB, I’m a graduate student in AI Scientist at FIAP, and I work as a Data Engineering Assistant at Brasal, where I help move the data platform from Microsoft Fabric to Snowflake.',
+        'I’m Gustavo Martins Gripaldi, a data and AI engineer based in Brasília, Brazil. I hold a B.Sc. in Computer Engineering from IESB, I start a graduate program in AI Scientist at FIAP in March 2027, and I work as a Data Engineering Assistant at Brasal, where I help move the data platform from Microsoft Fabric to Snowflake.',
         'Before data, I built software: at PGFN (Brazil’s National Treasury Attorney’s Office) I shipped a digital repository platform in 8 months, saving R$ 1 million. Today I combine both worlds: pipelines, dimensional modeling and Power BI on one side; Angular, Python, Java and desktop apps on the other.',
       ],
     },
@@ -209,12 +209,11 @@ export const UI = {
 
 export const EXPERIENCE = [
   {
-    org: 'Grovic Data',
-    logo: '/img/logos/grovic.webp',
-    url: 'https://grovicdata.com',
-    role: { pt: 'Cofundador & Engenheiro de Software', en: 'Co-founder & Software Engineer' },
-    period: { pt: '2026 – Atual', en: '2026 – Present' },
-    place: { pt: 'Remoto', en: 'Remote' },
+    org: 'Brasal Participações',
+    logo: '/img/logos/brasal.webp',
+    role: { pt: 'Assistente de Engenharia de Dados', en: 'Data Engineering Assistant' },
+    period: { pt: 'Set 2025 – Atual', en: 'Sep 2025 – Present' },
+    place: { pt: 'Brasília, DF', en: 'Brasília, Brazil' },
     bullets: {
       pt: [
         'Atuo na migração da plataforma de dados do Microsoft Fabric e do Azure Synapse para o Snowflake: arquitetura Medallion com Dynamic Iceberg Tables, task graphs e a conta inteira como código no Git.',
@@ -260,6 +259,27 @@ export const EXPERIENCE = [
     ],
   },
   {
+    org: 'Grovic Data',
+    logo: '/img/logos/grovic.webp',
+    url: 'https://grovicdata.com',
+    role: { pt: 'Cofundador & Engenheiro de Software', en: 'Co-founder & Software Engineer' },
+    period: { pt: 'Abr 2026 – Atual', en: 'Apr 2026 – Present' },
+    place: { pt: 'Remoto', en: 'Remote' },
+    bullets: {
+      pt: [
+        'Cofundei a Grovic Data, empresa de inteligência operacional (dados, IA e automação) com conformidade à LGPD.',
+        'Construí o ProntuSMART, prontuário eletrônico idealizado para a Clínica Escola de Fisioterapia da UCB e descrito em artigo revisado por pares (Journal of Health Informatics, CBIS 2026).',
+        'Desenvolvo o Valerium, plataforma white-label multi-tenant de gestão empresarial (finanças, CRM, agendamento, contratos e IA).',
+      ],
+      en: [
+        'Co-founded Grovic Data, an operational-intelligence company (data, AI and automation), LGPD-compliant.',
+        'Built ProntuSMART, an electronic health record designed for UCB’s physiotherapy teaching clinic and described in a peer-reviewed paper (Journal of Health Informatics, CBIS 2026).',
+        'Building Valerium, a multi-tenant white-label business management platform (finance, CRM, scheduling, contracts and AI).',
+      ],
+    },
+    stack: ['Next.js', 'Angular', 'FastAPI', 'Supabase', 'MongoDB'],
+  },
+  {
     org: 'Brasal Refrigerantes',
     logo: '/img/logos/brasal.webp',
     role: { pt: 'Estagiário em Ciência de Dados', en: 'Data Science Intern' },
@@ -303,22 +323,11 @@ export const EXPERIENCE = [
     },
     stack: ['Java', 'Spring Boot', 'Angular', 'PostgreSQL', 'Apache Solr', 'Docker'],
   },
-  {
-    org: 'Formatech Reformas',
-    logo: '',
-    role: { pt: 'Estagiário de Marketing', en: 'Marketing Intern' },
-    period: { pt: 'Jan 2021 – Dez 2022', en: 'Jan 2021 – Dec 2022' },
-    place: { pt: 'João Pessoa, PB', en: 'João Pessoa, Brazil' },
-    bullets: {
-      pt: ['Gestão de redes sociais e produção gráfica/audiovisual (Canva, Photoshop, Premiere Pro); apoio ao CEO em faturamento e atendimento.'],
-      en: ['Social media management and graphic/video production (Canva, Photoshop, Premiere Pro); supported the CEO with invoicing and customer service.'],
-    },
-    stack: [],
-  },
 ];
 
 export const SKILLS = [
-  { label: { pt: 'Engenharia de Dados & BI', en: 'Data Engineering & BI' }, items: ['Snowflake', 'Microsoft Fabric', 'PySpark', 'Pentaho (PDI)', 'Azure Data Lake', 'Azure Synapse', 'OneLake', 'ETL / ELT', 'Star Schema', 'Medallion', 'Lakehouse', 'Data Warehouse', 'Data Quality', 'DataOps'] },
+  { label: { pt: 'Engenharia de Dados & BI', en: 'Data Engineering & BI' }, items: ['Snowflake', 'Snowpark', 'Apache Iceberg', 'Microsoft Fabric', 'PySpark', 'Pentaho (PDI)', 'Azure Data Lake', 'Azure Synapse', 'OneLake', 'ETL / ELT', 'Star Schema', 'Medallion', 'Lakehouse', 'Data Warehouse', 'Data Quality', 'DataOps'] },
+  { label: { pt: 'IA & Machine Learning', en: 'AI & Machine Learning' }, items: ['Machine Learning', 'scikit-learn', 'XGBoost', 'LLMs', 'MCP', 'Semantic Views', 'Streamlit'] },
   { label: { pt: 'Visualização', en: 'Visualization' }, items: ['Power BI', 'DAX avançado', 'Dashboards', 'Storytelling de dados'] },
   { label: { pt: 'Linguagens & Backend', en: 'Languages & Backend' }, items: ['Python', 'Pandas', 'FastAPI', 'SQL', 'Java', 'Spring Boot', 'C / C++', 'APIs REST'] },
   { label: { pt: 'Bancos de dados', en: 'Databases' }, items: ['PostgreSQL', 'SQL Server', 'Oracle', 'MySQL', 'MongoDB', 'Apache Solr', 'Supabase'] },
@@ -338,7 +347,7 @@ export const EDUCATION = [
     school: 'FIAP',
     logo: '',
     url: 'https://postech.fiap.com.br/curso/ai-scientist/',
-    period: { pt: 'Dez 2026 – Jan 2028 (em andamento)', en: 'Dec 2026 – Jan 2028 (in progress)' },
+    period: { pt: 'Início em mar 2027', en: 'Starting Mar 2027' },
     note: { pt: 'Lato sensu, 360 h: Machine Learning, Deep Learning, NLP, IA generativa (LLMs, RAG, agentes) e MLOps.', en: 'Lato sensu, 360 h: Machine Learning, Deep Learning, NLP, generative AI (LLMs, RAG, agents) and MLOps.' },
   },
   {

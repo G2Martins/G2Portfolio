@@ -121,8 +121,8 @@ export const PROJECTS: Project[] = [
     category: 'web',
     group: 'grovic',
     summary: {
-      pt: 'Prontuário eletrônico em produção para a Clínica Escola de Fisioterapia da UCB, com metas SMART e RBAC.',
-      en: 'Electronic health record in production for UCB’s physiotherapy teaching clinic, with SMART goals and RBAC.',
+      pt: 'Prontuário eletrônico idealizado para a Clínica Escola de Fisioterapia da UCB, com metas SMART e RBAC.',
+      en: 'Electronic health record designed for UCB’s physiotherapy teaching clinic, with SMART goals and RBAC.',
     },
     description: {
       pt: [
@@ -137,8 +137,8 @@ export const PROJECTS: Project[] = [
       ],
     },
     highlights: {
-      pt: ['Em produção para clínica escola real', 'Artigo revisado por pares no Journal of Health Informatics (CBIS 2026)', 'RBAC: administrador, docente e estagiário', 'Metas SMART e rastreamento de evolução do paciente', 'Dashboards de progresso por meta'],
-      en: ['In production for a real teaching clinic', 'Peer-reviewed paper in the Journal of Health Informatics (CBIS 2026)', 'RBAC: admin, professor and intern', 'SMART goals and patient progress tracking', 'Per-goal progress dashboards'],
+      pt: ['Idealizado para uma clínica escola real', 'Artigo revisado por pares no Journal of Health Informatics (CBIS 2026)', 'RBAC: administrador, docente e estagiário', 'Metas SMART e rastreamento de evolução do paciente', 'Dashboards de progresso por meta'],
+      en: ['Designed for a real teaching clinic', 'Peer-reviewed paper in the Journal of Health Informatics (CBIS 2026)', 'RBAC: admin, professor and intern', 'SMART goals and patient progress tracking', 'Per-goal progress dashboards'],
     },
     stack: ['Angular', 'Tailwind CSS', 'FastAPI', 'Python', 'MongoDB', 'JWT'],
     role: { pt: 'Cofundador (full stack)', en: 'Co-founder (full stack)' },

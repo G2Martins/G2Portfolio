@@ -55,6 +55,6 @@ export class App {
 
   protected toggleTheme() {
     const dark = this.doc.documentElement.classList.toggle('dark');
-    try { localStorage.setItem('theme', dark ? 'dark' : 'light'); } catch {}
+    try { sessionStorage.setItem('theme', dark ? 'dark' : 'light'); } catch {}
   }
 }

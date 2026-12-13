@@ -2,14 +2,14 @@
 
 > **Spec viva.** Porta de entrada lida pelo agente toda sessão. Não duplica o [README.md](README.md), **aponta** pra ele. Atualize quando uma regra, comando, módulo ou armadilha mudar.
 >
-> **Última revisão:** 2026-12-08
+> **Última revisão:** 2026-12-13
 > **Rodar, estrutura, SEO e deploy em detalhe:** [README.md](README.md)
 
 ---
 
 ## 1. O que é
 
-Portfólio pessoal de **Gustavo Martins Gripaldi** (engenheiro de dados e dev full stack, Brasília), no ar em **<https://g2portfolio.grovicdata.com>** (GitHub Pages + CNAME). Objetivo: ranquear em primeiro para "Gustavo Martins Gripaldi" e converter recrutador (CV em PDF, contato, projetos com demo ao vivo). PT-BR (`/`) + EN (`/en`), tema claro e escuro.
+Portfólio pessoal de **Gustavo Martins Gripaldi** (engenheiro de dados e de IA, Brasília), no ar em **<https://g2portfolio.grovicdata.com>** (GitHub Pages + CNAME). Objetivo: ranquear em primeiro para "Gustavo Martins Gripaldi" e converter recrutador (CV em PDF, contato, projetos com demo ao vivo). PT-BR (`/`) + EN (`/en`), tema claro e escuro.
 
 ## 2. Stack + Comandos
 
@@ -46,6 +46,8 @@ npm run indexnow     # depois do deploy no ar: avisa Bing/Yandex (IndexNow) de t
 - **Sem travessão "—" em texto visível** (copy, alt, títulos, llms.txt, manifest, OG, metadados do PDF). Usar ":", ",", "." ou "·".
 - **Sem pronome em texto na terceira pessoa** sobre o Gustavo (llms.txt etc.): usar o nome ou frase sem sujeito.
 - **Links internos sempre com barra no fim** (`/projetos/x/`): o GitHub Pages responde `/projetos/x` com 301. O `TrailingSlashSerializer` (`src/app/shared/trailing-slash.ts`) faz isso no router e o `npm run check` falha se aparecer link sem barra.
+- **Posicionamento = headline do LinkedIn** ("Data Engineer | AI Engineer | Snowflake | Python | Azure | MLOps", sempre em inglês): eyebrow do hero, títulos e descrições SEO seguem "dados e IA". Estágio de marketing (Formatech) fora de tudo.
+- **Tema segue o navegador em toda visita** (`prefers-color-scheme`, inclusive troca ao vivo). O botão sobrepõe só na aba (`sessionStorage`); nunca voltar a salvar em `localStorage`, senão quem clicou uma vez fica preso no tema antigo.
 - **Elemento de LCP sem animação de entrada** (lead do hero, resumo do projeto): opacidade 0 no início atrasa o LCP.
 - **Toda rota pré-renderizada.** APIs do browser só em `afterNextRender` ou eventos.
 - **Animação só `transform`/`opacity`**, respeitando `prefers-reduced-motion`; conteúdo visível sem JS (gate `.js` em `styles.css`).
