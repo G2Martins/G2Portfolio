@@ -106,7 +106,7 @@ export const UI = {
     { value: { pt: '20+', en: '20+' }, label: { pt: 'projetos publicados', en: 'shipped projects' } },
   ],
   now: [
-    { org: 'Brasal Participações', role: { pt: 'Assistente de Engenharia de Dados', en: 'Data Engineering Assistant' }, meta: 'Snowflake · Iceberg · Snowpark · MCP' },
+    { org: 'Brasal Participações', role: { pt: 'Engenheiro de Dados', en: 'Data Engineer' }, meta: 'Snowflake · Iceberg · Snowpark · MCP' },
     { org: 'FIAP', role: { pt: 'Pós em AI Scientist · início mar 2027', en: 'AI Scientist graduate program · starts Mar 2027' }, meta: 'ML · Deep Learning · GenAI · MLOps' },
     { org: 'Grovic Data', role: { pt: 'Cofundador', en: 'Co-founder' }, meta: 'Valerium · ProntuSMART' },
     { org: 'G2 Boost', role: { pt: 'Release v0.9.3', en: 'Release v0.9.3' }, meta: 'Windows · Rust + React' },
@@ -149,11 +149,11 @@ export const UI = {
     title: { pt: 'Entre o dado bruto e o produto final.', en: 'Between raw data and the finished product.' },
     body: {
       pt: [
-        'Sou Gustavo Martins Gripaldi, engenheiro de dados e de IA em Brasília. Sou bacharel em Engenharia de Computação pelo IESB, começo em março de 2027 a pós-graduação em AI Scientist na FIAP e sou Assistente de Engenharia de Dados na Brasal, onde atuo na migração da plataforma de dados do Microsoft Fabric para o Snowflake.',
+        'Sou Gustavo Martins Gripaldi, engenheiro de dados e de IA em Brasília. Sou bacharel em Engenharia de Computação pelo IESB, começo em março de 2027 a pós-graduação em AI Scientist na FIAP e sou Engenheiro de Dados na Brasal, onde atuo na migração da plataforma de dados do Microsoft Fabric para o Snowflake.',
         'Antes dos dados, construí software: na PGFN entreguei uma plataforma de repositório digital em 8 meses, gerando R$ 1 milhão de economia. Hoje junto os dois mundos: pipelines, modelagem dimensional e Power BI de um lado; Angular, Python, Java e apps desktop do outro.',
       ],
       en: [
-        'I’m Gustavo Martins Gripaldi, a data and AI engineer based in Brasília, Brazil. I hold a B.Sc. in Computer Engineering from IESB, I start a graduate program in AI Scientist at FIAP in March 2027, and I work as a Data Engineering Assistant at Brasal, where I help move the data platform from Microsoft Fabric to Snowflake.',
+        'I’m Gustavo Martins Gripaldi, a data and AI engineer based in Brasília, Brazil. I hold a B.Sc. in Computer Engineering from IESB, I start a graduate program in AI Scientist at FIAP in March 2027, and I work as a Data Engineer at Brasal, where I help move the data platform from Microsoft Fabric to Snowflake.',
         'Before data, I built software: at PGFN (Brazil’s National Treasury Attorney’s Office) I shipped a digital repository platform in 8 months, saving R$ 1 million. Today I combine both worlds: pipelines, dimensional modeling and Power BI on one side; Angular, Python, Java and desktop apps on the other.',
       ],
     },
@@ -211,7 +211,7 @@ export const EXPERIENCE = [
   {
     org: 'Brasal Participações',
     logo: '/img/logos/brasal.webp',
-    role: { pt: 'Assistente de Engenharia de Dados', en: 'Data Engineering Assistant' },
+    role: { pt: 'Engenheiro de Dados', en: 'Data Engineer' },
     period: { pt: 'Set 2025 – Atual', en: 'Sep 2025 – Present' },
     place: { pt: 'Brasília, DF', en: 'Brasília, Brazil' },
     bullets: {
@@ -304,7 +304,7 @@ export const EXPERIENCE = [
   {
     org: 'Procuradoria-Geral da Fazenda Nacional (PGFN)',
     logo: '/img/logos/pgfn.webp',
-    role: { pt: 'Estagiário de TI (Desenvolvimento Full Stack)', en: 'IT Intern (Full Stack Development)' },
+    role: { pt: 'Estagiário em Ciência de Dados', en: 'Data Science Intern' },
     period: { pt: 'Jan 2024 – Abr 2025', en: 'Jan 2024 – Apr 2025' },
     place: { pt: 'Brasília, DF', en: 'Brasília, Brazil' },
     bullets: {

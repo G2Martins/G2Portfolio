@@ -1,8 +1,8 @@
 # Gustavo Martins Gripaldi | Engenheiro de Dados & Engenheiro de IA
 
-Gustavo Martins Gripaldi é engenheiro de dados e de IA em Brasília (DF, Brasil), com foco em Snowflake, Python, Azure e MLOps. Atua como Assistente de Engenharia de Dados na Brasal Participações, é cofundador da Grovic Data e criador do G2 Boost. Bacharel em Engenharia de Computação pelo IESB (2026), começa a pós-graduação em AI Scientist na FIAP em março de 2027.
+Gustavo Martins Gripaldi é engenheiro de dados e de IA em Brasília (DF, Brasil), com foco em Snowflake, Python, Azure e MLOps. Atua como Engenheiro de Dados na Brasal Participações, é cofundador da Grovic Data e criador do G2 Boost. Bacharel em Engenharia de Computação pelo IESB (2026), começa a pós-graduação em AI Scientist na FIAP em março de 2027.
 
-Sou Gustavo Martins Gripaldi, engenheiro de dados e de IA em Brasília. Sou bacharel em Engenharia de Computação pelo IESB, começo em março de 2027 a pós-graduação em AI Scientist na FIAP e sou Assistente de Engenharia de Dados na Brasal, onde atuo na migração da plataforma de dados do Microsoft Fabric para o Snowflake.
+Sou Gustavo Martins Gripaldi, engenheiro de dados e de IA em Brasília. Sou bacharel em Engenharia de Computação pelo IESB, começo em março de 2027 a pós-graduação em AI Scientist na FIAP e sou Engenheiro de Dados na Brasal, onde atuo na migração da plataforma de dados do Microsoft Fabric para o Snowflake.
 
 Antes dos dados, construí software: na PGFN entreguei uma plataforma de repositório digital em 8 meses, gerando R$ 1 milhão de economia. Hoje junto os dois mundos: pipelines, modelagem dimensional e Power BI de um lado; Angular, Python, Java e apps desktop do outro.
 
@@ -14,7 +14,7 @@ Antes dos dados, construí software: na PGFN entreguei uma plataforma de reposit
 
 ## Experiência
 
-### Assistente de Engenharia de Dados, Brasal Participações
+### Engenheiro de Dados, Brasal Participações
 Set 2025 – Atual · Brasília, DF
 
 - Atuo na migração da plataforma de dados do Microsoft Fabric e do Azure Synapse para o Snowflake: arquitetura Medallion com Dynamic Iceberg Tables, task graphs e a conta inteira como código no Git.
@@ -49,7 +49,7 @@ Abr 2025 – Set 2025 · Brasília, DF
 
 Stack: Python, Power BI, Power Automate, SQL, DAX
 
-### Estagiário de TI (Desenvolvimento Full Stack), Procuradoria-Geral da Fazenda Nacional (PGFN)
+### Estagiário em Ciência de Dados, Procuradoria-Geral da Fazenda Nacional (PGFN)
 Jan 2024 – Abr 2025 · Brasília, DF
 
 - Customizei e implantei do zero a plataforma de repositório digital DSpace: entregue em 8 meses (consultorias estimavam 1,5 ano), economia direta de R$ 1 milhão.
@@ -442,9 +442,9 @@ Idiomas: Português (Nativo), Inglês (Intermediário (profissional)), Espanhol 
 
 # Gustavo Martins Gripaldi | Data Engineer & AI Engineer
 
-Gustavo Martins Gripaldi is a data and AI engineer based in Brasília, Brazil, focused on Snowflake, Python, Azure and MLOps. Works as a Data Engineering Assistant at Brasal Participações, co-founded Grovic Data and created G2 Boost. B.Sc. in Computer Engineering from IESB (2026), starting a graduate program in AI Scientist at FIAP in March 2027.
+Gustavo Martins Gripaldi is a data and AI engineer based in Brasília, Brazil, focused on Snowflake, Python, Azure and MLOps. Works as a Data Engineer at Brasal Participações, co-founded Grovic Data and created G2 Boost. B.Sc. in Computer Engineering from IESB (2026), starting a graduate program in AI Scientist at FIAP in March 2027.
 
-I’m Gustavo Martins Gripaldi, a data and AI engineer based in Brasília, Brazil. I hold a B.Sc. in Computer Engineering from IESB, I start a graduate program in AI Scientist at FIAP in March 2027, and I work as a Data Engineering Assistant at Brasal, where I help move the data platform from Microsoft Fabric to Snowflake.
+I’m Gustavo Martins Gripaldi, a data and AI engineer based in Brasília, Brazil. I hold a B.Sc. in Computer Engineering from IESB, I start a graduate program in AI Scientist at FIAP in March 2027, and I work as a Data Engineer at Brasal, where I help move the data platform from Microsoft Fabric to Snowflake.
 
 Before data, I built software: at PGFN (Brazil’s National Treasury Attorney’s Office) I shipped a digital repository platform in 8 months, saving R$ 1 million. Today I combine both worlds: pipelines, dimensional modeling and Power BI on one side; Angular, Python, Java and desktop apps on the other.
 
@@ -456,7 +456,7 @@ Before data, I built software: at PGFN (Brazil’s National Treasury Attorney’
 
 ## Experience
 
-### Data Engineering Assistant, Brasal Participações
+### Data Engineer, Brasal Participações
 Sep 2025 – Present · Brasília, Brazil
 
 - Working on moving the data platform from Microsoft Fabric and Azure Synapse to Snowflake: Medallion architecture on Dynamic Iceberg Tables, task graphs and the whole account as code in Git.
@@ -491,7 +491,7 @@ Apr 2025 – Sep 2025 · Brasília, Brazil
 
 Stack: Python, Power BI, Power Automate, SQL, DAX
 
-### IT Intern (Full Stack Development), Procuradoria-Geral da Fazenda Nacional (PGFN)
+### Data Science Intern, Procuradoria-Geral da Fazenda Nacional (PGFN)
 Jan 2024 – Apr 2025 · Brasília, Brazil
 
 - Customized and deployed the DSpace digital repository platform from scratch: delivered in 8 months (consultancies estimated 1.5 years), saving R$ 1 million.
