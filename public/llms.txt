@@ -1,15 +1,15 @@
 # Gustavo Martins Gripaldi
 
-> Gustavo Martins Gripaldi é engenheiro de dados & desenvolvedor full stack em Brasília (DF, Brasil). Atua como Assistente de Engenharia de Dados na Brasal Participações (Snowflake, SQL, PySpark, Power BI), é cofundador da Grovic Data e criador do G2 Boost. Estuda Engenharia da Computação no IESB (2023–2026).
+> Gustavo Martins Gripaldi é engenheiro de dados e de IA em Brasília (DF, Brasil), com foco em Snowflake, Python, Azure e MLOps. Atua como Assistente de Engenharia de Dados na Brasal Participações, é cofundador da Grovic Data e criador do G2 Boost. Bacharel em Engenharia de Computação pelo IESB (2026), começa a pós-graduação em AI Scientist na FIAP em março de 2027.
 
-Gustavo Martins Gripaldi is a data engineer & full stack developer based in Brasília, Brazil. Works as a Data Engineering Assistant at Brasal Participações (Snowflake, SQL, PySpark, Power BI), co-founded Grovic Data and created G2 Boost. Computer Engineering student at IESB (2023–2026).
+Gustavo Martins Gripaldi is a data and AI engineer based in Brasília, Brazil, focused on Snowflake, Python, Azure and MLOps. Works as a Data Engineering Assistant at Brasal Participações, co-founded Grovic Data and created G2 Boost. B.Sc. in Computer Engineering from IESB (2026), starting a graduate program in AI Scientist at FIAP in March 2027.
 
 Também conhecido como / also known as: Gustavo Gripaldi, Gustavo Martins, G2Martins. Contato: gustavogripaldi@outlook.com · LinkedIn: https://www.linkedin.com/in/g2martins/ · GitHub: https://github.com/G2Martins
 
 ## Perfil / Profile
 
-- [Portfólio (PT-BR)](https://g2portfolio.grovicdata.com/): Gustavo Martins Gripaldi, engenheiro de dados em Brasília: Snowflake, Microsoft Fabric, Python, SQL e IA aplicada. Pós em AI Scientist (FIAP).
-- [Portfolio (English)](https://g2portfolio.grovicdata.com/en/): Gustavo Martins Gripaldi, data engineer in Brasília, Brazil: Snowflake, Microsoft Fabric, Python, SQL and applied AI. AI Scientist grad student (FIAP).
+- [Portfólio (PT-BR)](https://g2portfolio.grovicdata.com/): Gustavo Martins Gripaldi, engenheiro de dados e de IA em Brasília: Snowflake, Python, Azure, Microsoft Fabric, SQL e MLOps. Pós em AI Scientist (FIAP).
+- [Portfolio (English)](https://g2portfolio.grovicdata.com/en/): Gustavo Martins Gripaldi, data and AI engineer in Brasília, Brazil: Snowflake, Python, Azure, Microsoft Fabric, SQL and MLOps. AI Scientist graduate program (FIAP).
 - [Currículo (PDF, PT-BR)](https://g2portfolio.grovicdata.com/cv/gustavo-martins-gripaldi-cv.pdf): CV completo com experiência, projetos e certificações
 - [Résumé (PDF, English)](https://g2portfolio.grovicdata.com/cv/gustavo-martins-gripaldi-cv-en.pdf): full résumé in English
 - [LinkedIn](https://www.linkedin.com/in/g2martins/): perfil profissional

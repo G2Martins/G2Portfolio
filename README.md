@@ -54,7 +54,8 @@ Atualizar `G2BOOST` em `content.ts` (versão, data, nomes e tamanhos dos arquivo
 
 Linguagem visual herdada do Valerium (Grovic Data): papel quente, um acento azul `#003ADD`, Geist Sans/Mono,
 eyebrows mono numerados, cards com moldura dupla e ticks nos cantos, dot grid. Tema claro/escuro segue o sistema
-e pode ser alternado (salvo em `localStorage`).
+(`prefers-color-scheme`) em toda visita nova e acompanha a troca ao vivo; o botão só sobrepõe na aba atual
+(`sessionStorage`), então quem já clicou antes não fica preso no tema antigo.
 
 ## Deploy
 

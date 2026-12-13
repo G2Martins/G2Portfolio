@@ -1,8 +1,8 @@
-# Gustavo Martins Gripaldi | Engenheiro de Dados & Desenvolvedor Full Stack
+# Gustavo Martins Gripaldi | Engenheiro de Dados & Engenheiro de IA
 
-Gustavo Martins Gripaldi é engenheiro de dados & desenvolvedor full stack em Brasília (DF, Brasil). Atua como Assistente de Engenharia de Dados na Brasal Participações (Snowflake, SQL, PySpark, Power BI), é cofundador da Grovic Data e criador do G2 Boost. Estuda Engenharia da Computação no IESB (2023–2026).
+Gustavo Martins Gripaldi é engenheiro de dados e de IA em Brasília (DF, Brasil), com foco em Snowflake, Python, Azure e MLOps. Atua como Assistente de Engenharia de Dados na Brasal Participações, é cofundador da Grovic Data e criador do G2 Boost. Bacharel em Engenharia de Computação pelo IESB (2026), começa a pós-graduação em AI Scientist na FIAP em março de 2027.
 
-Sou Gustavo Martins Gripaldi, engenheiro de dados e desenvolvedor full stack em Brasília. Sou bacharel em Engenharia de Computação pelo IESB, pós-graduando em AI Scientist na FIAP e Assistente de Engenharia de Dados na Brasal, onde atuo na migração da plataforma de dados do Microsoft Fabric para o Snowflake.
+Sou Gustavo Martins Gripaldi, engenheiro de dados e de IA em Brasília. Sou bacharel em Engenharia de Computação pelo IESB, começo em março de 2027 a pós-graduação em AI Scientist na FIAP e sou Assistente de Engenharia de Dados na Brasal, onde atuo na migração da plataforma de dados do Microsoft Fabric para o Snowflake.
 
 Antes dos dados, construí software: na PGFN entreguei uma plataforma de repositório digital em 8 meses, gerando R$ 1 milhão de economia. Hoje junto os dois mundos: pipelines, modelagem dimensional e Power BI de um lado; Angular, Python, Java e apps desktop do outro.
 
@@ -14,8 +14,8 @@ Antes dos dados, construí software: na PGFN entreguei uma plataforma de reposit
 
 ## Experiência
 
-### Cofundador & Engenheiro de Software, Grovic Data
-2026 – Atual · Remoto
+### Assistente de Engenharia de Dados, Brasal Participações
+Set 2025 – Atual · Brasília, DF
 
 - Atuo na migração da plataforma de dados do Microsoft Fabric e do Azure Synapse para o Snowflake: arquitetura Medallion com Dynamic Iceberg Tables, task graphs e a conta inteira como código no Git.
 - Reescrevi ingestões de APIs REST e SOAP como stored procedures em Snowpark Python com carga incremental: o Agidesk caiu de 1h05 para 29 min, com 56% menos créditos, e o LG (RH) de 3h55 para 23 min nos dias úteis.
@@ -29,6 +29,15 @@ Reconhecimentos:
 - Agente Top · Semana do Parceiro 2026: Destaque da categoria: mais de 100 chamados atendidos, 100% de satisfação dos clientes e todos os prazos cumpridos.
 - Destaque do Mês em Performance (março de 2026): Entregas de dados, documentação de governança, treinamento de D&A, People Analytics no Fabric e migração do ambiente de dados para a nuvem.
 - Destaque do Mês em Clima (novembro de 2025): Reconhecido pelo espírito colaborativo, pela comunicação entre as áreas e pelo apoio ao time.
+
+### Cofundador & Engenheiro de Software, Grovic Data
+2026 – Atual · Remoto
+
+- Cofundei a Grovic Data, empresa de inteligência operacional (dados, IA e automação) com conformidade à LGPD.
+- Construí o ProntuSMART, prontuário eletrônico em produção para a Clínica Escola de Fisioterapia da UCB.
+- Desenvolvo o Valerium, plataforma white-label multi-tenant de gestão empresarial (finanças, CRM, agendamento, contratos e IA).
+
+Stack: Next.js, Angular, FastAPI, Supabase, MongoDB
 
 ### Estagiário em Ciência de Dados, Brasal Refrigerantes
 Abr 2025 – Set 2025 · Brasília, DF
@@ -49,11 +58,6 @@ Jan 2024 – Abr 2025 · Brasília, DF
 - Reduzi em 85% o tempo de transferência manual de pareceres jurídicos para planilhas; conteinerizei com Docker e fiz deploy em Linux.
 
 Stack: Java, Spring Boot, Angular, PostgreSQL, Apache Solr, Docker
-
-### Estagiário de Marketing, Formatech Reformas
-Jan 2021 – Dez 2022 · João Pessoa, PB
-
-- Gestão de redes sociais e produção gráfica/audiovisual (Canva, Photoshop, Premiere Pro); apoio ao CEO em faturamento e atendimento.
 
 ## Publicações e na mídia
 
@@ -410,7 +414,8 @@ Repositórios dos bootcamps e formações da DIO (Digital Innovation One), inclu
 
 ## Competências
 
-- Engenharia de Dados & BI: Snowflake, Microsoft Fabric, PySpark, Pentaho (PDI), Azure Data Lake, Azure Synapse, OneLake, ETL / ELT, Star Schema, Medallion, Lakehouse, Data Warehouse, Data Quality, DataOps
+- Engenharia de Dados & BI: Snowflake, Snowpark, Apache Iceberg, Microsoft Fabric, PySpark, Pentaho (PDI), Azure Data Lake, Azure Synapse, OneLake, ETL / ELT, Star Schema, Medallion, Lakehouse, Data Warehouse, Data Quality, DataOps
+- IA & Machine Learning: Machine Learning, scikit-learn, XGBoost, LLMs, MCP, Semantic Views, Streamlit
 - Visualização: Power BI, DAX avançado, Dashboards, Storytelling de dados
 - Linguagens & Backend: Python, Pandas, FastAPI, SQL, Java, Spring Boot, C / C++, APIs REST
 - Bancos de dados: PostgreSQL, SQL Server, Oracle, MySQL, MongoDB, Apache Solr, Supabase
@@ -421,7 +426,7 @@ Idiomas: Português (Nativo), Inglês (Intermediário (profissional)), Espanhol 
 
 ## Formação & certificações
 
-- Pós-graduação em AI Scientist (Ciência de Dados e Modelagem de IA), FIAP, Dez 2026 – Jan 2028 (em andamento). Lato sensu, 360 h: Machine Learning, Deep Learning, NLP, IA generativa (LLMs, RAG, agentes) e MLOps.
+- Pós-graduação em AI Scientist (Ciência de Dados e Modelagem de IA), FIAP, Início em mar 2027. Lato sensu, 360 h: Machine Learning, Deep Learning, NLP, IA generativa (LLMs, RAG, agentes) e MLOps.
 - Bacharelado em Engenharia de Computação, Instituto de Educação Superior de Brasília (IESB), Mar 2023 – Dez 2026. TCC aprovado: Routify, roteamento preditivo com XGBoost. Monitor de Algoritmos e Programação de Computadores (APC I).
 - Google Data Analytics Professional Certificate, Google (2026): https://www.coursera.org/account/accomplishments/professional-cert/P6OB1DH8NRQG
 - AI Skills Fest 2026, Microsoft (2026): https://www.credly.com/badges/8001e6ec-67ca-427e-bb84-cf1097341025/linked_in_profile
@@ -435,11 +440,11 @@ Idiomas: Português (Nativo), Inglês (Intermediário (profissional)), Espanhol 
 
 ---
 
-# Gustavo Martins Gripaldi | Data Engineer & Full Stack Developer
+# Gustavo Martins Gripaldi | Data Engineer & AI Engineer
 
-Gustavo Martins Gripaldi is a data engineer & full stack developer based in Brasília, Brazil. Works as a Data Engineering Assistant at Brasal Participações (Snowflake, SQL, PySpark, Power BI), co-founded Grovic Data and created G2 Boost. Computer Engineering student at IESB (2023–2026).
+Gustavo Martins Gripaldi is a data and AI engineer based in Brasília, Brazil, focused on Snowflake, Python, Azure and MLOps. Works as a Data Engineering Assistant at Brasal Participações, co-founded Grovic Data and created G2 Boost. B.Sc. in Computer Engineering from IESB (2026), starting a graduate program in AI Scientist at FIAP in March 2027.
 
-I’m Gustavo Martins Gripaldi, a data engineer and full stack developer based in Brasília, Brazil. I hold a B.Sc. in Computer Engineering from IESB, I’m a graduate student in AI Scientist at FIAP, and I work as a Data Engineering Assistant at Brasal, where I help move the data platform from Microsoft Fabric to Snowflake.
+I’m Gustavo Martins Gripaldi, a data and AI engineer based in Brasília, Brazil. I hold a B.Sc. in Computer Engineering from IESB, I start a graduate program in AI Scientist at FIAP in March 2027, and I work as a Data Engineering Assistant at Brasal, where I help move the data platform from Microsoft Fabric to Snowflake.
 
 Before data, I built software: at PGFN (Brazil’s National Treasury Attorney’s Office) I shipped a digital repository platform in 8 months, saving R$ 1 million. Today I combine both worlds: pipelines, dimensional modeling and Power BI on one side; Angular, Python, Java and desktop apps on the other.
 
@@ -451,8 +456,8 @@ Before data, I built software: at PGFN (Brazil’s National Treasury Attorney’
 
 ## Experience
 
-### Co-founder & Software Engineer, Grovic Data
-2026 – Present · Remote
+### Data Engineering Assistant, Brasal Participações
+Sep 2025 – Present · Brasília, Brazil
 
 - Working on moving the data platform from Microsoft Fabric and Azure Synapse to Snowflake: Medallion architecture on Dynamic Iceberg Tables, task graphs and the whole account as code in Git.
 - Rewrote REST and SOAP API ingestion as Snowpark Python stored procedures with incremental loads: Agidesk dropped from 1h05 to 29 min with 56% fewer credits, and LG (HR) from 3h55 to 23 min on weekdays.
@@ -466,6 +471,15 @@ Recognition:
 - Top Agent · Partner Week 2026: Category winner: 100+ tickets resolved, 100% customer satisfaction and every deadline met.
 - Employee of the Month, Performance (March 2026): Data deliveries, data-governance documentation, D&A training, People Analytics on Fabric and the move of the data platform to the cloud.
 - Employee of the Month, Team Climate (November 2025): Recognized for collaboration, cross-team communication and supporting the team.
+
+### Co-founder & Software Engineer, Grovic Data
+2026 – Present · Remote
+
+- Co-founded Grovic Data, an operational-intelligence company (data, AI and automation), LGPD-compliant.
+- Built ProntuSMART, an electronic health record in production for UCB’s physiotherapy teaching clinic.
+- Building Valerium, a multi-tenant white-label business management platform (finance, CRM, scheduling, contracts and AI).
+
+Stack: Next.js, Angular, FastAPI, Supabase, MongoDB
 
 ### Data Science Intern, Brasal Refrigerantes
 Apr 2025 – Sep 2025 · Brasília, Brazil
@@ -486,11 +500,6 @@ Jan 2024 – Apr 2025 · Brasília, Brazil
 - Cut manual transfer of legal opinions into spreadsheets by 85%; containerized with Docker and deployed on Linux.
 
 Stack: Java, Spring Boot, Angular, PostgreSQL, Apache Solr, Docker
-
-### Marketing Intern, Formatech Reformas
-Jan 2021 – Dec 2022 · João Pessoa, Brazil
-
-- Social media management and graphic/video production (Canva, Photoshop, Premiere Pro); supported the CEO with invoicing and customer service.
 
 ## Writing & media
 
@@ -847,7 +856,8 @@ Repositories from DIO (Digital Innovation One) bootcamps, including the Santande
 
 ## Skills
 
-- Data Engineering & BI: Snowflake, Microsoft Fabric, PySpark, Pentaho (PDI), Azure Data Lake, Azure Synapse, OneLake, ETL / ELT, Star Schema, Medallion, Lakehouse, Data Warehouse, Data Quality, DataOps
+- Data Engineering & BI: Snowflake, Snowpark, Apache Iceberg, Microsoft Fabric, PySpark, Pentaho (PDI), Azure Data Lake, Azure Synapse, OneLake, ETL / ELT, Star Schema, Medallion, Lakehouse, Data Warehouse, Data Quality, DataOps
+- AI & Machine Learning: Machine Learning, scikit-learn, XGBoost, LLMs, MCP, Semantic Views, Streamlit
 - Visualization: Power BI, DAX avançado, Dashboards, Storytelling de dados
 - Languages & Backend: Python, Pandas, FastAPI, SQL, Java, Spring Boot, C / C++, APIs REST
 - Databases: PostgreSQL, SQL Server, Oracle, MySQL, MongoDB, Apache Solr, Supabase
@@ -858,7 +868,7 @@ Languages: Portuguese (Native), English (Intermediate (professional working)), S
 
 ## Education & certifications
 
-- Graduate program in AI Scientist (Data Science and AI Modeling), FIAP, Dec 2026 – Jan 2028 (in progress). Lato sensu, 360 h: Machine Learning, Deep Learning, NLP, generative AI (LLMs, RAG, agents) and MLOps.
+- Graduate program in AI Scientist (Data Science and AI Modeling), FIAP, Starting Mar 2027. Lato sensu, 360 h: Machine Learning, Deep Learning, NLP, generative AI (LLMs, RAG, agents) and MLOps.
 - B.Sc. in Computer Engineering, Instituto de Educação Superior de Brasília (IESB), Mar 2023 – Dec 2026. Approved capstone: Routify, predictive routing with XGBoost. Teaching assistant for Algorithms and Computer Programming (APC I).
 - Google Data Analytics Professional Certificate, Google (2026): https://www.coursera.org/account/accomplishments/professional-cert/P6OB1DH8NRQG
 - AI Skills Fest 2026, Microsoft (2026): https://www.credly.com/badges/8001e6ec-67ca-427e-bb84-cf1097341025/linked_in_profile
