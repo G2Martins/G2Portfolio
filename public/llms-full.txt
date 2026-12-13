@@ -31,10 +31,10 @@ Reconhecimentos:
 - Destaque do Mês em Clima (novembro de 2025): Reconhecido pelo espírito colaborativo, pela comunicação entre as áreas e pelo apoio ao time.
 
 ### Cofundador & Engenheiro de Software, Grovic Data
-2026 – Atual · Remoto
+Abr 2026 – Atual · Remoto
 
 - Cofundei a Grovic Data, empresa de inteligência operacional (dados, IA e automação) com conformidade à LGPD.
-- Construí o ProntuSMART, prontuário eletrônico em produção para a Clínica Escola de Fisioterapia da UCB.
+- Construí o ProntuSMART, prontuário eletrônico idealizado para a Clínica Escola de Fisioterapia da UCB e descrito em artigo revisado por pares (Journal of Health Informatics, CBIS 2026).
 - Desenvolvo o Valerium, plataforma white-label multi-tenant de gestão empresarial (finanças, CRM, agendamento, contratos e IA).
 
 Stack: Next.js, Angular, FastAPI, Supabase, MongoDB
@@ -113,7 +113,7 @@ Controle de acesso por perfil (administrador, docente e estagiário), autentica�
 
 O desenvolvimento e a apresentação do sistema viraram artigo revisado por pares (double blind) no Journal of Health Informatics, publicado nos anais do XXI Congresso Brasileiro de Informática em Saúde (CBIS 2026), em coautoria com a equipe de fisioterapia da UCB.
 
-- Em produção para clínica escola real
+- Idealizado para uma clínica escola real
 - Artigo revisado por pares no Journal of Health Informatics (CBIS 2026)
 - RBAC: administrador, docente e estagiário
 - Metas SMART e rastreamento de evolução do paciente
@@ -473,10 +473,10 @@ Recognition:
 - Employee of the Month, Team Climate (November 2025): Recognized for collaboration, cross-team communication and supporting the team.
 
 ### Co-founder & Software Engineer, Grovic Data
-2026 – Present · Remote
+Apr 2026 – Present · Remote
 
 - Co-founded Grovic Data, an operational-intelligence company (data, AI and automation), LGPD-compliant.
-- Built ProntuSMART, an electronic health record in production for UCB’s physiotherapy teaching clinic.
+- Built ProntuSMART, an electronic health record designed for UCB’s physiotherapy teaching clinic and described in a peer-reviewed paper (Journal of Health Informatics, CBIS 2026).
 - Building Valerium, a multi-tenant white-label business management platform (finance, CRM, scheduling, contracts and AI).
 
 Stack: Next.js, Angular, FastAPI, Supabase, MongoDB
@@ -555,7 +555,7 @@ Role-based access (admin, professor, intern), JWT authentication and a FastAPI b
 
 Building and presenting the system became a double-blind peer-reviewed paper in the Journal of Health Informatics, published in the proceedings of the 21st Brazilian Congress of Health Informatics (CBIS 2026), co-authored with the UCB physiotherapy team.
 
-- In production for a real teaching clinic
+- Designed for a real teaching clinic
 - Peer-reviewed paper in the Journal of Health Informatics (CBIS 2026)
 - RBAC: admin, professor and intern
 - SMART goals and patient progress tracking

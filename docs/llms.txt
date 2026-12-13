@@ -19,7 +19,7 @@ Também conhecido como / also known as: Gustavo Gripaldi, Gustavo Martins, G2Mar
 
 - [Grovic Data](https://grovicdata.com): Inteligência Operacional Corporativa. Empresa brasileira de inteligência operacional: produtos de dados, IA e automação para nichos como saúde, serviços, restaurantes e imobiliárias, com conformidade à LGPD.
 - [Valerium](https://g2portfolio.grovicdata.com/projetos/valerium/): Plataforma white-label multi-tenant de gestão empresarial: finanças, CRM, agendamento, contratos e IA. Site: https://valerium.grovicdata.com
-- [ProntuSMART](https://g2portfolio.grovicdata.com/projetos/prontusmart/): Prontuário eletrônico em produção para a Clínica Escola de Fisioterapia da UCB, com metas SMART e RBAC. Site: https://prontusmart.grovicdata.com
+- [ProntuSMART](https://g2portfolio.grovicdata.com/projetos/prontusmart/): Prontuário eletrônico idealizado para a Clínica Escola de Fisioterapia da UCB, com metas SMART e RBAC. Site: https://prontusmart.grovicdata.com
 - [grovicdata.com](https://g2portfolio.grovicdata.com/projetos/grovic-data/): Site institucional bilíngue da Grovic Data: rápido, sem build, com páginas de produto e i18n PT/EN. Site: https://grovicdata.com
 
 ## G2 Boost (app desktop / desktop app)

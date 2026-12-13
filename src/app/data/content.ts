@@ -263,17 +263,17 @@ export const EXPERIENCE = [
     logo: '/img/logos/grovic.webp',
     url: 'https://grovicdata.com',
     role: { pt: 'Cofundador & Engenheiro de Software', en: 'Co-founder & Software Engineer' },
-    period: { pt: '2026 – Atual', en: '2026 – Present' },
+    period: { pt: 'Abr 2026 – Atual', en: 'Apr 2026 – Present' },
     place: { pt: 'Remoto', en: 'Remote' },
     bullets: {
       pt: [
         'Cofundei a Grovic Data, empresa de inteligência operacional (dados, IA e automação) com conformidade à LGPD.',
-        'Construí o ProntuSMART, prontuário eletrônico em produção para a Clínica Escola de Fisioterapia da UCB.',
+        'Construí o ProntuSMART, prontuário eletrônico idealizado para a Clínica Escola de Fisioterapia da UCB e descrito em artigo revisado por pares (Journal of Health Informatics, CBIS 2026).',
         'Desenvolvo o Valerium, plataforma white-label multi-tenant de gestão empresarial (finanças, CRM, agendamento, contratos e IA).',
       ],
       en: [
         'Co-founded Grovic Data, an operational-intelligence company (data, AI and automation), LGPD-compliant.',
-        'Built ProntuSMART, an electronic health record in production for UCB’s physiotherapy teaching clinic.',
+        'Built ProntuSMART, an electronic health record designed for UCB’s physiotherapy teaching clinic and described in a peer-reviewed paper (Journal of Health Informatics, CBIS 2026).',
         'Building Valerium, a multi-tenant white-label business management platform (finance, CRM, scheduling, contracts and AI).',
       ],
     },
