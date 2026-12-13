@@ -2,7 +2,9 @@
 
 Gustavo Martins Gripaldi é engenheiro de dados e de IA em Brasília (DF, Brasil), com foco em Snowflake, Python, Azure e MLOps. Atua como Engenheiro de Dados na Brasal Participações, é cofundador da Grovic Data e criador do G2 Boost. Bacharel em Engenharia de Computação pelo IESB (2026), começa a pós-graduação em AI Scientist na FIAP em março de 2027.
 
-Sou Gustavo Martins Gripaldi, engenheiro de dados e de IA em Brasília. Sou bacharel em Engenharia de Computação pelo IESB, começo em março de 2027 a pós-graduação em AI Scientist na FIAP e sou Engenheiro de Dados na Brasal, onde atuo na migração da plataforma de dados do Microsoft Fabric para o Snowflake.
+Sou Gustavo Martins Gripaldi, engenheiro de dados com foco em engenharia de IA, em Brasília. Construo plataformas de dados de ponta a ponta no Snowflake e na Microsoft Azure: da ingestão de APIs em Python à camada semântica governada que agentes de IA e LLMs consultam com segurança.
+
+Sou Engenheiro de Dados na Brasal, onde atuo na migração da plataforma de dados do Microsoft Fabric para o Snowflake, bacharel em Engenharia de Computação pelo IESB e começo em março de 2027 a pós-graduação em AI Scientist na FIAP.
 
 Antes dos dados, construí software: na PGFN entreguei uma plataforma de repositório digital em 8 meses, gerando R$ 1 milhão de economia. Hoje junto os dois mundos: pipelines, modelagem dimensional e Power BI de um lado; Angular, Python, Java e apps desktop do outro.
 
@@ -414,13 +416,17 @@ Repositórios dos bootcamps e formações da DIO (Digital Innovation One), inclu
 
 ## Competências
 
-- Engenharia de Dados & BI: Snowflake, Snowpark, Apache Iceberg, Microsoft Fabric, PySpark, Pentaho (PDI), Azure Data Lake, Azure Synapse, OneLake, ETL / ELT, Star Schema, Medallion, Lakehouse, Data Warehouse, Data Quality, DataOps
-- IA & Machine Learning: Machine Learning, scikit-learn, XGBoost, LLMs, MCP, Semantic Views, Streamlit
-- Visualização: Power BI, DAX avançado, Dashboards, Storytelling de dados
-- Linguagens & Backend: Python, Pandas, FastAPI, SQL, Java, Spring Boot, C / C++, APIs REST
-- Bancos de dados: PostgreSQL, SQL Server, Oracle, MySQL, MongoDB, Apache Solr, Supabase
-- Full Stack: Angular, TypeScript, React, Next.js, Tailwind CSS, HTML, CSS
-- DevOps & Ferramentas: Git, GitLab, Docker, Linux, Terraform, AWS, Power Automate, Jira, SAP ECC
+- Engenharia de Dados: Snowflake, Dynamic Tables, Apache Iceberg, Snowpark Python, Snowflake Tasks, PySpark, SQL, ETL / ELT, MERGE incremental, Pentaho (PDI), REST / SOAP APIs
+- Arquitetura & Modelagem de Dados: Medallion, Lakehouse, Data Warehouse, Star Schema, Semantic Views
+- Computação em Nuvem: Microsoft Azure, Microsoft Fabric, Azure Synapse, OneLake, AWS
+- Engenharia de IA & IA Generativa: MCP, Snowflake Cortex, Cortex Agents, LLMs (Claude), AI Agents
+- Machine Learning & MLOps: scikit-learn, XGBoost, Optuna, pandas, NumPy, FastAPI
+- Governança de Dados & FinOps: RBAC, Masking Policies, LGPD, Data Quality, DataOps, FinOps
+- BI & Visualização: Power BI, DAX, Streamlit, Data Storytelling
+- Programação: Python, SQL, Java, Spring Boot, TypeScript, Rust, C / C++
+- Bancos de Dados: PostgreSQL, Oracle, SQL Server, MySQL, MongoDB, Supabase, Apache Solr
+- DevOps & Ferramentas: Git, GitHub, GitLab, Docker, Linux, Terraform, Snowflake CLI, Power Automate, Jira
+- Full Stack: Angular, React, Next.js, Tailwind CSS
 
 Idiomas: Português (Nativo), Inglês (Intermediário (profissional)), Espanhol (Básico)
 
@@ -444,7 +450,9 @@ Idiomas: Português (Nativo), Inglês (Intermediário (profissional)), Espanhol 
 
 Gustavo Martins Gripaldi is a data and AI engineer based in Brasília, Brazil, focused on Snowflake, Python, Azure and MLOps. Works as a Data Engineer at Brasal Participações, co-founded Grovic Data and created G2 Boost. B.Sc. in Computer Engineering from IESB (2026), starting a graduate program in AI Scientist at FIAP in March 2027.
 
-I’m Gustavo Martins Gripaldi, a data and AI engineer based in Brasília, Brazil. I hold a B.Sc. in Computer Engineering from IESB, I start a graduate program in AI Scientist at FIAP in March 2027, and I work as a Data Engineer at Brasal, where I help move the data platform from Microsoft Fabric to Snowflake.
+I’m Gustavo Martins Gripaldi, a data engineer focused on AI engineering, based in Brasília, Brazil. I build data platforms end to end on Snowflake and Microsoft Azure: from API ingestion in Python to the governed semantic layer that AI agents and LLMs query safely.
+
+I work as a Data Engineer at Brasal, where I help move the data platform from Microsoft Fabric to Snowflake. I hold a B.Sc. in Computer Engineering from IESB and start a graduate program in AI Scientist at FIAP in March 2027.
 
 Before data, I built software: at PGFN (Brazil’s National Treasury Attorney’s Office) I shipped a digital repository platform in 8 months, saving R$ 1 million. Today I combine both worlds: pipelines, dimensional modeling and Power BI on one side; Angular, Python, Java and desktop apps on the other.
 
@@ -856,13 +864,17 @@ Repositories from DIO (Digital Innovation One) bootcamps, including the Santande
 
 ## Skills
 
-- Data Engineering & BI: Snowflake, Snowpark, Apache Iceberg, Microsoft Fabric, PySpark, Pentaho (PDI), Azure Data Lake, Azure Synapse, OneLake, ETL / ELT, Star Schema, Medallion, Lakehouse, Data Warehouse, Data Quality, DataOps
-- AI & Machine Learning: Machine Learning, scikit-learn, XGBoost, LLMs, MCP, Semantic Views, Streamlit
-- Visualization: Power BI, DAX avançado, Dashboards, Storytelling de dados
-- Languages & Backend: Python, Pandas, FastAPI, SQL, Java, Spring Boot, C / C++, APIs REST
-- Databases: PostgreSQL, SQL Server, Oracle, MySQL, MongoDB, Apache Solr, Supabase
-- Full Stack: Angular, TypeScript, React, Next.js, Tailwind CSS, HTML, CSS
-- DevOps & Tools: Git, GitLab, Docker, Linux, Terraform, AWS, Power Automate, Jira, SAP ECC
+- Data Engineering: Snowflake, Dynamic Tables, Apache Iceberg, Snowpark Python, Snowflake Tasks, PySpark, SQL, ETL / ELT, MERGE incremental, Pentaho (PDI), REST / SOAP APIs
+- Data Architecture & Modeling: Medallion, Lakehouse, Data Warehouse, Star Schema, Semantic Views
+- Cloud Computing: Microsoft Azure, Microsoft Fabric, Azure Synapse, OneLake, AWS
+- AI Engineering & Generative AI: MCP, Snowflake Cortex, Cortex Agents, LLMs (Claude), AI Agents
+- Machine Learning & MLOps: scikit-learn, XGBoost, Optuna, pandas, NumPy, FastAPI
+- Data Governance & FinOps: RBAC, Masking Policies, LGPD, Data Quality, DataOps, FinOps
+- BI & Visualization: Power BI, DAX, Streamlit, Data Storytelling
+- Programming: Python, SQL, Java, Spring Boot, TypeScript, Rust, C / C++
+- Databases: PostgreSQL, Oracle, SQL Server, MySQL, MongoDB, Supabase, Apache Solr
+- DevOps & Tools: Git, GitHub, GitLab, Docker, Linux, Terraform, Snowflake CLI, Power Automate, Jira
+- Full Stack: Angular, React, Next.js, Tailwind CSS
 
 Languages: Portuguese (Native), English (Intermediate (professional working)), Spanish (Basic)
 
