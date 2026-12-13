@@ -149,11 +149,13 @@ export const UI = {
     title: { pt: 'Entre o dado bruto e o produto final.', en: 'Between raw data and the finished product.' },
     body: {
       pt: [
-        'Sou Gustavo Martins Gripaldi, engenheiro de dados e de IA em Brasília. Sou bacharel em Engenharia de Computação pelo IESB, começo em março de 2027 a pós-graduação em AI Scientist na FIAP e sou Engenheiro de Dados na Brasal, onde atuo na migração da plataforma de dados do Microsoft Fabric para o Snowflake.',
+        'Sou Gustavo Martins Gripaldi, engenheiro de dados com foco em engenharia de IA, em Brasília. Construo plataformas de dados de ponta a ponta no Snowflake e na Microsoft Azure: da ingestão de APIs em Python à camada semântica governada que agentes de IA e LLMs consultam com segurança.',
+        'Sou Engenheiro de Dados na Brasal, onde atuo na migração da plataforma de dados do Microsoft Fabric para o Snowflake, bacharel em Engenharia de Computação pelo IESB e começo em março de 2027 a pós-graduação em AI Scientist na FIAP.',
         'Antes dos dados, construí software: na PGFN entreguei uma plataforma de repositório digital em 8 meses, gerando R$ 1 milhão de economia. Hoje junto os dois mundos: pipelines, modelagem dimensional e Power BI de um lado; Angular, Python, Java e apps desktop do outro.',
       ],
       en: [
-        'I’m Gustavo Martins Gripaldi, a data and AI engineer based in Brasília, Brazil. I hold a B.Sc. in Computer Engineering from IESB, I start a graduate program in AI Scientist at FIAP in March 2027, and I work as a Data Engineer at Brasal, where I help move the data platform from Microsoft Fabric to Snowflake.',
+        'I’m Gustavo Martins Gripaldi, a data engineer focused on AI engineering, based in Brasília, Brazil. I build data platforms end to end on Snowflake and Microsoft Azure: from API ingestion in Python to the governed semantic layer that AI agents and LLMs query safely.',
+        'I work as a Data Engineer at Brasal, where I help move the data platform from Microsoft Fabric to Snowflake. I hold a B.Sc. in Computer Engineering from IESB and start a graduate program in AI Scientist at FIAP in March 2027.',
         'Before data, I built software: at PGFN (Brazil’s National Treasury Attorney’s Office) I shipped a digital repository platform in 8 months, saving R$ 1 million. Today I combine both worlds: pipelines, dimensional modeling and Power BI on one side; Angular, Python, Java and desktop apps on the other.',
       ],
     },
@@ -173,8 +175,8 @@ export const UI = {
     eyebrow: { pt: '07 · Contato', en: '07 · Contact' },
     title: { pt: 'Vamos conversar.', en: 'Let’s talk.' },
     lead: {
-      pt: 'Aberto a vagas em engenharia de dados, IA aplicada e BI: João Pessoa (presencial, híbrido ou remoto), Brasília (híbrido ou remoto) e remoto em todo o Brasil.',
-      en: 'Open to data engineering, applied AI and BI roles: João Pessoa (on-site, hybrid or remote), Brasília (hybrid or remote) and remote anywhere in Brazil.',
+      pt: 'Aberto a vagas de Data Engineer, AI Engineer, Analytics Engineer e ML Engineer: João Pessoa (presencial, híbrido ou remoto), Brasília (híbrido ou remoto) e remoto em todo o Brasil.',
+      en: 'Open to Data Engineer, AI Engineer, Analytics Engineer and ML Engineer roles: João Pessoa (on-site, hybrid or remote), Brasília (hybrid or remote) and remote anywhere in Brazil.',
     },
     copy: { pt: 'Copiar e-mail', en: 'Copy e-mail' },
     copied: { pt: 'E-mail copiado', en: 'E-mail copied' },
@@ -326,13 +328,18 @@ export const EXPERIENCE = [
 ];
 
 export const SKILLS = [
-  { label: { pt: 'Engenharia de Dados & BI', en: 'Data Engineering & BI' }, items: ['Snowflake', 'Snowpark', 'Apache Iceberg', 'Microsoft Fabric', 'PySpark', 'Pentaho (PDI)', 'Azure Data Lake', 'Azure Synapse', 'OneLake', 'ETL / ELT', 'Star Schema', 'Medallion', 'Lakehouse', 'Data Warehouse', 'Data Quality', 'DataOps'] },
-  { label: { pt: 'IA & Machine Learning', en: 'AI & Machine Learning' }, items: ['Machine Learning', 'scikit-learn', 'XGBoost', 'LLMs', 'MCP', 'Semantic Views', 'Streamlit'] },
-  { label: { pt: 'Visualização', en: 'Visualization' }, items: ['Power BI', 'DAX avançado', 'Dashboards', 'Storytelling de dados'] },
-  { label: { pt: 'Linguagens & Backend', en: 'Languages & Backend' }, items: ['Python', 'Pandas', 'FastAPI', 'SQL', 'Java', 'Spring Boot', 'C / C++', 'APIs REST'] },
-  { label: { pt: 'Bancos de dados', en: 'Databases' }, items: ['PostgreSQL', 'SQL Server', 'Oracle', 'MySQL', 'MongoDB', 'Apache Solr', 'Supabase'] },
-  { label: { pt: 'Full Stack', en: 'Full Stack' }, items: ['Angular', 'TypeScript', 'React', 'Next.js', 'Tailwind CSS', 'HTML', 'CSS'] },
-  { label: { pt: 'DevOps & Ferramentas', en: 'DevOps & Tools' }, items: ['Git', 'GitLab', 'Docker', 'Linux', 'Terraform', 'AWS', 'Power Automate', 'Jira', 'SAP ECC'] },
+  // Same categories as the LinkedIn "About" (mentor format), plus Full Stack for the web projects shown here.
+  { label: { pt: 'Engenharia de Dados', en: 'Data Engineering' }, items: ['Snowflake', 'Dynamic Tables', 'Apache Iceberg', 'Snowpark Python', 'Snowflake Tasks', 'PySpark', 'SQL', 'ETL / ELT', 'MERGE incremental', 'Pentaho (PDI)', 'REST / SOAP APIs'] },
+  { label: { pt: 'Arquitetura & Modelagem de Dados', en: 'Data Architecture & Modeling' }, items: ['Medallion', 'Lakehouse', 'Data Warehouse', 'Star Schema', 'Semantic Views'] },
+  { label: { pt: 'Computação em Nuvem', en: 'Cloud Computing' }, items: ['Microsoft Azure', 'Microsoft Fabric', 'Azure Synapse', 'OneLake', 'AWS'] },
+  { label: { pt: 'Engenharia de IA & IA Generativa', en: 'AI Engineering & Generative AI' }, items: ['MCP', 'Snowflake Cortex', 'Cortex Agents', 'LLMs (Claude)', 'AI Agents'] },
+  { label: { pt: 'Machine Learning & MLOps', en: 'Machine Learning & MLOps' }, items: ['scikit-learn', 'XGBoost', 'Optuna', 'pandas', 'NumPy', 'FastAPI'] },
+  { label: { pt: 'Governança de Dados & FinOps', en: 'Data Governance & FinOps' }, items: ['RBAC', 'Masking Policies', 'LGPD', 'Data Quality', 'DataOps', 'FinOps'] },
+  { label: { pt: 'BI & Visualização', en: 'BI & Visualization' }, items: ['Power BI', 'DAX', 'Streamlit', 'Data Storytelling'] },
+  { label: { pt: 'Programação', en: 'Programming' }, items: ['Python', 'SQL', 'Java', 'Spring Boot', 'TypeScript', 'Rust', 'C / C++'] },
+  { label: { pt: 'Bancos de Dados', en: 'Databases' }, items: ['PostgreSQL', 'Oracle', 'SQL Server', 'MySQL', 'MongoDB', 'Supabase', 'Apache Solr'] },
+  { label: { pt: 'DevOps & Ferramentas', en: 'DevOps & Tools' }, items: ['Git', 'GitHub', 'GitLab', 'Docker', 'Linux', 'Terraform', 'Snowflake CLI', 'Power Automate', 'Jira'] },
+  { label: { pt: 'Full Stack', en: 'Full Stack' }, items: ['Angular', 'React', 'Next.js', 'Tailwind CSS'] },
 ];
 
 export const LANGUAGES = [
