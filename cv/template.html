@@ -11,7 +11,7 @@
   @page { size: A4; margin: 40.5pt 15mm 15mm; }
 
   :root {
-    --navy: #14345c;
+    --navy: #141414; /* near-black, like the ATS model CV */
     --ink: #1a1a1a;
     --muted: #333;
     --meta: #444;
@@ -22,6 +22,7 @@
   a { color: var(--link); }
   b { font-weight: 700; }
 
+  body > header { text-align: center; }
   h1 { font-size: 20pt; line-height: 1.22; color: var(--navy); }
   .headline { font-weight: 700; color: var(--navy); margin-top: 1pt; }
   .contact { font-size: 9pt; line-height: 12pt; color: var(--muted); }
@@ -82,7 +83,7 @@
   {% for j in experience %}
   <article class="job">
     <header>
-      <h3>{{ j.role }} · {{ j.org }}</h3>
+      <h3>{{ j.org }} | {{ j.role }}</h3>
       <p class="meta">{{ j.place }} | {{ j.period }}</p>
     </header>
     <ul class="bul">
@@ -117,10 +118,7 @@
 
 <section>
   <h2>{{ labels.languages }}</h2>
-  <ul class="rows">
-    {% for l in languages %}<li>{{ l.name }}: {{ l.level }}</li>
-    {% endfor %}
-  </ul>
+  <p>{% for l in languages %}{% if not loop.first %}<span class="dot">·</span>{% endif %}{{ l.name }}: {{ l.level }}{% endfor %}</p>
 </section>
 </body>
 </html>

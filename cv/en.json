@@ -2,9 +2,9 @@
   "lang": "en",
   "out": "public/cv/gustavo-martins-gripaldi-cv-en.pdf",
   "meta": {
-    "title": "Gustavo Martins Gripaldi | Resume (Data Engineer, Snowflake)",
-    "subject": "Resume of Gustavo Martins Gripaldi, Data Engineer (Snowflake, Microsoft Fabric, Python, SQL) and AI Scientist graduate student, Brasília, Brazil",
-    "keywords": "Gustavo Martins Gripaldi, Data Engineer, Data Engineering, Snowflake, Microsoft Fabric, Apache Iceberg, Snowpark, Python, SQL, PySpark, ETL, ELT, Lakehouse, Medallion Architecture, Power BI, Streamlit, Machine Learning, Generative AI, MCP, Data Governance, Brasília"
+    "title": "Gustavo Martins Gripaldi | Resume (Data Engineer, AI Engineer)",
+    "subject": "Resume of Gustavo Martins Gripaldi, Data Engineer and AI Engineer (Snowflake, Python, Azure, MLOps), Brasília, Brazil",
+    "keywords": "Gustavo Martins Gripaldi, Data Engineer, AI Engineer, Data Engineering, Snowflake, Python, SQL, Microsoft Azure, Microsoft Fabric, Azure Synapse, MLOps, Machine Learning, Generative AI, LLM, MCP, Snowpark, Apache Iceberg, PySpark, ETL, ELT, Data Pipelines, Lakehouse, Medallion Architecture, Data Warehouse, Data Modeling, Data Governance, Power BI, Streamlit, Brasília"
   },
   "labels": {
     "summary": "Professional Summary",
@@ -19,11 +19,11 @@
   "name": "Gustavo Martins Gripaldi",
   "headline": [
     "Data Engineer",
+    "AI Engineer",
     "Snowflake",
-    "Microsoft Fabric",
     "Python",
-    "SQL",
-    "Applied AI"
+    "Azure",
+    "MLOps"
   ],
   "contact": [
     "Brasília, DF, Brazil",
@@ -47,39 +47,47 @@
       "url": "https://g2portfolio.grovicdata.com/en/"
     }
   ],
-  "summary": "Data Engineer with 2+ years of experience across data engineering and software development. At Brasal, I work on migrating the data platform from Microsoft Fabric to Snowflake: Medallion architecture on Dynamic Iceberg Tables, API ingestion in Snowpark Python, task-graph orchestration, LGPD-aligned governance and a semantic layer (Semantic Views and MCP servers) that connects AI agents to the data securely. Before that, I delivered a digital repository platform in Java, Spring Boot and Angular at PGFN, Brazil's National Treasury Attorney's Office. B.Sc. in Computer Engineering from IESB (2026) and graduate student in AI Scientist at FIAP, focused on Machine Learning, generative AI and MLOps.",
+  "summary": "Data Engineer focused on AI engineering, with 2+ years of experience across data engineering and software development. I build end-to-end data platforms on Snowflake and Microsoft Azure, from API ingestion in Python to the governed semantic layer that AI agents query. At Brasal, I work on migrating the data platform from Microsoft Fabric and Azure Synapse to Snowflake: Medallion architecture on Dynamic Iceberg Tables, ELT pipelines in Snowpark Python with incremental loads, task graph orchestration, LGPD-aligned data governance and FinOps, and Semantic Views plus 6 MCP servers that connect LLMs and AI agents to governed metrics. Previously delivered a Java, Spring Boot and Angular platform at PGFN in 8 months, saving R$ 1 million. B.Sc. in Computer Engineering (IESB, 2026); graduate specialization in AI Scientist (Machine Learning, generative AI and MLOps) at FIAP starting March 2027.",
   "skills": [
     {
       "label": "Data Engineering",
-      "text": "Snowflake (Dynamic Tables, Apache Iceberg, Snowpark Python, Tasks, Streamlit in Snowflake), Microsoft Fabric, Azure Synapse, OneLake, PySpark, SQL, Pentaho Data Integration (PDI), ETL/ELT pipelines, Medallion Architecture, Lakehouse, Data Warehouse, Dimensional Modeling (Star Schema)."
+      "text": "Snowflake (Dynamic Tables, Apache Iceberg, Snowpark Python, Tasks, Streamlit in Snowflake), PySpark, SQL, ETL/ELT data pipelines, incremental loads (MERGE), Pentaho Data Integration (PDI), and REST and SOAP API ingestion."
     },
     {
-      "label": "AI & Machine Learning",
-      "text": "scikit-learn, XGBoost, Optuna, pandas, NumPy, Snowflake Cortex (Semantic Views, Cortex Agents), MCP (Model Context Protocol), LLM integration."
+      "label": "Data Architecture and Modeling",
+      "text": "Medallion Architecture, Lakehouse, Data Warehouse, Dimensional Modeling (Star Schema), and Semantic Layer (Semantic Views)."
     },
     {
-      "label": "Governance & FinOps",
-      "text": "RBAC, masking policies, LGPD (Brazil's GDPR), Data Quality, DataOps, cloud cost monitoring."
+      "label": "Cloud Computing",
+      "text": "Microsoft Azure (Microsoft Fabric, Azure Synapse Analytics, OneLake), Snowflake on Azure, and AWS."
     },
     {
-      "label": "BI & Visualization",
-      "text": "Power BI (advanced DAX), Streamlit, dashboards and data storytelling."
+      "label": "AI Engineering and Generative AI",
+      "text": "MCP (Model Context Protocol) servers, Snowflake Cortex (Cortex Agents, Semantic Views), LLM integration (Claude), and AI agents over governed data."
     },
     {
-      "label": "Languages & Backend",
-      "text": "Python (FastAPI), SQL, Java (Spring Boot), TypeScript, Rust, C/C++, REST and SOAP APIs."
+      "label": "Machine Learning and MLOps",
+      "text": "scikit-learn, XGBoost, Optuna, pandas, NumPy, time-series validation, model evaluation (ROC, calibration, precision, recall, F1), and model serving with FastAPI."
+    },
+    {
+      "label": "Data Governance and FinOps",
+      "text": "RBAC, masking policies, LGPD (Brazil's GDPR), Data Quality, DataOps, and cloud cost monitoring."
+    },
+    {
+      "label": "BI and Visualization",
+      "text": "Power BI (advanced DAX), Streamlit, and data storytelling."
+    },
+    {
+      "label": "Programming and Frontend",
+      "text": "Python (FastAPI), SQL, Java (Spring Boot), TypeScript, Rust, C/C++, Angular, React, and Next.js."
     },
     {
       "label": "Databases",
-      "text": "PostgreSQL, Oracle, SQL Server, MySQL, MongoDB, Supabase, Apache Solr."
+      "text": "PostgreSQL, Oracle, SQL Server, MySQL, MongoDB, Supabase, and Apache Solr."
     },
     {
-      "label": "Frontend",
-      "text": "Angular, React, Next.js, Tailwind CSS."
-    },
-    {
-      "label": "DevOps & Tools",
-      "text": "Git, GitHub, GitLab, Docker, Linux, Terraform, AWS, Snowflake CLI, Power Automate, Jira, SAP ECC."
+      "label": "DevOps and Tools",
+      "text": "Git, GitHub, GitLab, Docker, Linux, Terraform, Snowflake CLI, Power Automate, Jira, and SAP ECC."
     }
   ],
   "experience": [
@@ -87,9 +95,9 @@
       "role": "Data Engineering Assistant",
       "org": "Brasal Participações",
       "place": "Brasília, Brazil",
-      "period": "Sep 2025 – Present",
+      "period": "September 2025 – Present",
       "bullets": [
-        "Work on migrating the data platform from Microsoft Fabric and Azure Synapse to Snowflake Enterprise on Azure: Medallion architecture (Bronze, Silver, Gold and Platinum) on Dynamic Iceberg Tables, task-graph orchestration and the whole account as code in Git (RBAC, warehouses, secrets and network policies).",
+        "Work on migrating the data platform from Microsoft Fabric and Azure Synapse to Snowflake Enterprise on Azure: Medallion architecture (Bronze, Silver, Gold and Platinum) on Dynamic Iceberg Tables, task graph orchestration and the whole account as code in Git (RBAC, warehouses, secrets and network policies).",
         "Rewrote REST and SOAP API ingestion (Agidesk, LG, Sults, Runflow and SharePoint via Microsoft Graph) as Snowpark Python stored procedures with hash-based incremental loads (MERGE) and collection checks: the Agidesk load dropped from 1h05 to 29 min with 56% fewer credits, and the LG (HR) load from 3h55 to 23 min on weekdays.",
         "Built a Python converter that turns Fabric PySpark notebooks into Snowflake code (SQL and Snowpark Connect), generating each project's Silver layer, procedures and task graphs, with tests that run offline.",
         "Shipped Semantic Views and 6 managed Snowflake MCP servers so that Claude and Runflow AI agents query governed customer service, HR and sales metrics, with personal data masked.",
@@ -104,17 +112,17 @@
       "role": "Co-founder & Software Engineer",
       "org": "Grovic Data",
       "place": "Remote",
-      "period": "2026 – Present",
+      "period": "April 2026 – Present",
       "bullets": [
         "Co-founded Grovic Data, a data, AI and automation company for small and medium businesses, LGPD-compliant.",
-        "Built ProntuSMART, an electronic health record in production at UCB's physiotherapy teaching clinic (Angular, FastAPI, MongoDB, RBAC and JWT), and develop Valerium, a multi-tenant white-label SaaS platform (Next.js, Hono, tRPC, Drizzle and Supabase)."
+        "Built ProntuSMART, an electronic health record designed for UCB's physiotherapy teaching clinic (Angular, FastAPI, MongoDB, RBAC and JWT) and described in a peer-reviewed paper (Journal of Health Informatics, CBIS 2026), and develop Valerium, a multi-tenant white-label SaaS platform (Next.js, Hono, tRPC, Drizzle and Supabase)."
       ]
     },
     {
       "role": "Data Science Intern",
       "org": "Brasal Refrigerantes",
       "place": "Brasília, Brazil",
-      "period": "Apr 2025 – Sep 2025",
+      "period": "April 2025 – September 2025",
       "bullets": [
         "Automated in Python the migration from the legacy Rhevolution system to the LG platform (Gente 360° project): 136k+ exam rows and 20k medical certificates.",
         "Built a Microsoft Forms to Microsoft Lists flow with Power Automate for the psychosocial assessment (NR-1 compliance), with business rules and score-based alerts.",
@@ -123,9 +131,9 @@
     },
     {
       "role": "IT Intern (Full Stack Development)",
-      "org": "Procuradoria-Geral da Fazenda Nacional (PGFN)",
+      "org": "PGFN (Brazil's National Treasury Attorney's Office)",
       "place": "Brasília, Brazil",
-      "period": "Jan 2024 – Apr 2025",
+      "period": "January 2024 – April 2025",
       "bullets": [
         "Customized and deployed from scratch the DSpace digital repository of the Tax Affairs General Coordination: delivered in 8 months (consultancies estimated 1.5 years), saving R$ 1 million.",
         "Built the backend in Java, Spring Boot, Maven and Tomcat with PostgreSQL and Apache Solr indexing, and the Angular, TypeScript and Tailwind CSS interface with taxonomy search and metadata filters.",
@@ -155,11 +163,11 @@
   "education": [
     {
       "degree": "Graduate Specialization (lato sensu) in AI Scientist (Data Science and AI Modeling)",
-      "detail": "FIAP, online, 360 h | Dec 2026 – Jan 2028 (expected). Machine Learning, time series, Deep Learning, NLP, generative AI (LLMs, RAG, agents and LangChain) and MLOps."
+      "detail": "FIAP, online, 360 h | Starting March 2027. Machine Learning, time series, Deep Learning, NLP, generative AI (LLMs, RAG, agents and LangChain) and MLOps."
     },
     {
       "degree": "B.Sc. in Computer Engineering",
-      "detail": "IESB University Center, Brasília, Brazil | Feb 2023 – Dec 2026. Approved capstone: Routify. Teaching assistant for Algorithms and Computer Programming (APC I)."
+      "detail": "IESB University Center, Brasília, Brazil | February 2023 – December 2026. Approved capstone: Routify. Teaching assistant for Algorithms and Computer Programming (APC I)."
     }
   ],
   "certs": [
@@ -186,18 +194,6 @@
       "issuer": "DIO",
       "year": "2026",
       "url": "https://www.dio.me/certificate/1HLDDOYX/share"
-    },
-    {
-      "name": "Dynamics 365 CRM and Power Platform",
-      "issuer": "Smart Consulting",
-      "year": "2025",
-      "url": "https://www.linkedin.com/in/g2martins/details/certifications/"
-    },
-    {
-      "name": "Angular Developer Track",
-      "issuer": "DIO",
-      "year": "2024",
-      "url": "https://www.dio.me/certificate/W9DVXIFM/share"
     },
     {
       "name": "Santander Bootcamp: Fullstack Java + Angular and Backend Java",
