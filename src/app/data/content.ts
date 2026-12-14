@@ -44,15 +44,15 @@ export const GROVIC = {
 };
 
 export const G2BOOST = {
-  version: '0.9.3',
-  date: '2026-10-28',
+  version: '0.13.0',
+  date: '2026-12-13',
   releases: 'https://github.com/G2Martins/G2-Boost/releases',
   latest: 'https://github.com/G2Martins/G2-Boost/releases/latest',
   assets: [
-    { id: 'setup', file: 'G2-Boost_0.9.3_x64-setup.exe', size: '6,8 MB', label: { pt: 'Instalador (.exe)', en: 'Installer (.exe)' } as L },
-    { id: 'msi-pt', file: 'G2-Boost_0.9.3_x64_pt-BR.msi', size: '8,8 MB', label: { pt: 'MSI · Português', en: 'MSI · Portuguese' } as L },
-    { id: 'msi-en', file: 'G2-Boost_0.9.3_x64_en-US.msi', size: '8,8 MB', label: { pt: 'MSI · Inglês', en: 'MSI · English' } as L },
-    { id: 'zip', file: 'G2-Boost_0.9.3_x64-portable.zip', size: '6,7 MB', label: { pt: 'Portátil (.zip)', en: 'Portable (.zip)' } as L },
+    { id: 'setup', file: 'G2-Boost_0.13.0_x64-setup.exe', size: '7,4 MB', label: { pt: 'Instalador (.exe)', en: 'Installer (.exe)' } as L },
+    { id: 'msi-pt', file: 'G2-Boost_0.13.0_x64_pt-BR.msi', size: '9,7 MB', label: { pt: 'MSI · Português', en: 'MSI · Portuguese' } as L },
+    { id: 'msi-en', file: 'G2-Boost_0.13.0_x64_en-US.msi', size: '9,7 MB', label: { pt: 'MSI · Inglês', en: 'MSI · English' } as L },
+    { id: 'zip', file: 'G2-Boost_0.13.0_x64-portable.zip', size: '7,5 MB', label: { pt: 'Portátil (.zip)', en: 'Portable (.zip)' } as L },
   ],
   sums: 'SHA256SUMS.txt',
 };
@@ -109,7 +109,7 @@ export const UI = {
     { org: 'Brasal Participações', role: { pt: 'Engenheiro de Dados', en: 'Data Engineer' }, meta: 'Snowflake · Iceberg · Snowpark · MCP' },
     { org: 'FIAP', role: { pt: 'Pós em AI Scientist · início mar 2027', en: 'AI Scientist graduate program · starts Mar 2027' }, meta: 'ML · Deep Learning · GenAI · MLOps' },
     { org: 'Grovic Data', role: { pt: 'Cofundador', en: 'Co-founder' }, meta: 'Valerium · ProntuSMART' },
-    { org: 'G2 Boost', role: { pt: 'Release v0.9.3', en: 'Release v0.9.3' }, meta: 'Windows · Rust + React' },
+    { org: 'G2 Boost', role: { pt: 'Release v0.13.0', en: 'Release v0.13.0' }, meta: 'Windows · Rust + React' },
   ],
   release: {
     eyebrow: { pt: '01 · Lançamento', en: '01 · Release' },
@@ -124,7 +124,7 @@ export const UI = {
     notes: { pt: 'Notas da versão', en: 'Release notes' },
     details: { pt: 'Ver detalhes do projeto', en: 'Project details' },
     req: { pt: 'Windows 10/11 · x64 · PT-BR e EN', en: 'Windows 10/11 · x64 · PT-BR & EN' },
-    released: { pt: 'Publicado em 28 out 2026', en: 'Released Oct 28, 2026' },
+    released: { pt: 'Publicado em 13 dez 2026', en: 'Released Dec 13, 2026' },
   },
   grovic: {
     eyebrow: { pt: '02 · Grovic Data', en: '02 · Grovic Data' },

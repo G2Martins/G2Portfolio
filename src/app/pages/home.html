@@ -98,7 +98,7 @@
                      sizes="(min-width: 1024px) 640px, 100vw" />
           <div class="flex gap-2 p-3" role="group" [attr.aria-label]="l === 'pt' ? 'Capturas de tela' : 'Screenshots'">
             @for (img of boostProject.images; track img) {
-              <button type="button" class="aspect-[16/10] w-1/4 overflow-hidden rounded-md border-2 transition-colors"
+              <button type="button" class="aspect-[16/10] min-w-0 flex-1 overflow-hidden rounded-md border-2 transition-colors"
                       [class.border-accent]="shot() === $index" [class.border-transparent]="shot() !== $index"
                       (click)="shot.set($index)" [attr.aria-pressed]="shot() === $index"
                       [attr.aria-label]="(l === 'pt' ? 'Captura ' : 'Screenshot ') + ($index + 1)">

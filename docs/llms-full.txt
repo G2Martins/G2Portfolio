@@ -78,14 +78,14 @@ Stack: Rust, Tauri 2, React 19, TypeScript, Tailwind CSS, Vite, MCP
 
 O G2 Boost junta num só aplicativo o que normalmente exige várias ferramentas: diagnóstico do hardware, limpeza do Windows, debloat, analisador de disco, rede, jogos e ajustes de desempenho. Tudo com prévia, backup e um clique para desfazer, sem telemetria e sem driver de kernel.
 
-É um app desktop nativo em Rust (Tauri 2) com interface em React 19, distribuído com instaladores em português e inglês e checagem de atualização pelo GitHub. Também expõe um servidor MCP com 60 ferramentas, para que assistentes como Claude Desktop e Claude Code operem o app.
+É um app desktop nativo em Rust (Tauri 2) com interface em React 19, distribuído com instaladores em português e inglês e checagem de atualização pelo GitHub. Também expõe um servidor MCP com 65 ferramentas, para que assistentes como Claude Desktop e Claude Code operem o app.
 
-- 62 ajustes de desempenho reversíveis, perfis e desfazer em um clique
+- 64 ajustes de desempenho reversíveis, perfis e desfazer em um clique
 - Overlay in-game (FPS e 1% low) sem injeção e biblioteca com “Preparar e jogar”
-- Check-up do PC com ~20 medições, árvore de sensores e exportação CSV
-- Debloat em 3 níveis, limpeza com treemap de disco e instalador de apps via winget
-- Ferramentas de rede: bufferbloat, MTR e DNS; ajustes de GPU NVIDIA e AMD
-- Assistente de IA “Luli” e servidor MCP com 60 ferramentas
+- Monitor de hardware com cada thread do processador ao vivo, check-up com ~20 medições e exportação CSV
+- Debloat em 3 níveis, mapa do disco, sobras de apps removidos e instalador de apps via winget
+- Busca que leva a qualquer função do app, rede (bufferbloat, MTR, DNS) e ajustes de GPU NVIDIA e AMD
+- Assistente de IA “Luli” e servidor MCP com 65 ferramentas
 
 ### Valerium (2026) · Full Stack
 URL: https://g2portfolio.grovicdata.com/projetos/valerium/
@@ -526,14 +526,14 @@ Stack: Rust, Tauri 2, React 19, TypeScript, Tailwind CSS, Vite, MCP
 
 G2 Boost brings together what usually takes several tools: hardware diagnostics, Windows cleanup, debloat, disk analyzer, networking, games and performance tweaks. Everything has a preview, a backup and one-click undo, with no telemetry and no kernel driver.
 
-It is a native desktop app in Rust (Tauri 2) with a React 19 interface, shipped with Portuguese and English installers and update checks through GitHub. It also exposes an MCP server with 60 tools so assistants such as Claude Desktop and Claude Code can drive the app.
+It is a native desktop app in Rust (Tauri 2) with a React 19 interface, shipped with Portuguese and English installers and update checks through GitHub. It also exposes an MCP server with 65 tools so assistants such as Claude Desktop and Claude Code can drive the app.
 
-- 62 reversible performance tweaks, profiles and one-click undo
+- 64 reversible performance tweaks, profiles and one-click undo
 - Injection-free in-game overlay (FPS and 1% low) and a “Prepare & play” game library
-- PC check-up with ~20 measurements, sensor tree and CSV export
-- 3-level debloat, cleanup with disk treemap and winget app installer
-- Network tools: bufferbloat, MTR and DNS; NVIDIA and AMD GPU settings
-- “Luli” AI assistant and an MCP server with 60 tools
+- Hardware monitor with every CPU thread live, a check-up with ~20 measurements and CSV export
+- 3-level debloat, disk treemap, leftovers of removed apps and winget app installer
+- Search that reaches any feature of the app, networking (bufferbloat, MTR, DNS) and NVIDIA and AMD GPU settings
+- “Luli” AI assistant and an MCP server with 65 tools
 
 ### Valerium (2026) · Full Stack
 URL: https://g2portfolio.grovicdata.com/en/projects/valerium/

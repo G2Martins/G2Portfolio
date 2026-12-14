@@ -2,7 +2,7 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
   <url>
     <loc>https://g2portfolio.grovicdata.com/</loc>
-    <lastmod>2026-12-13</lastmod>
+    <lastmod>2026-12-14</lastmod>
     <priority>1.0</priority>
     <xhtml:link rel="alternate" hreflang="pt-BR" href="https://g2portfolio.grovicdata.com/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://g2portfolio.grovicdata.com/en/"/>
@@ -11,7 +11,7 @@
   </url>
   <url>
     <loc>https://g2portfolio.grovicdata.com/en/</loc>
-    <lastmod>2026-12-13</lastmod>
+    <lastmod>2026-12-14</lastmod>
     <priority>1.0</priority>
     <xhtml:link rel="alternate" hreflang="pt-BR" href="https://g2portfolio.grovicdata.com/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://g2portfolio.grovicdata.com/en/"/>
@@ -20,7 +20,7 @@
   </url>
   <url>
     <loc>https://g2portfolio.grovicdata.com/projetos/g2-boost/</loc>
-    <lastmod>2026-12-13</lastmod>
+    <lastmod>2026-12-14</lastmod>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="pt-BR" href="https://g2portfolio.grovicdata.com/projetos/g2-boost/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://g2portfolio.grovicdata.com/en/projects/g2-boost/"/>
@@ -29,10 +29,12 @@
     <image:image><image:loc>https://g2portfolio.grovicdata.com/img/projects/g2-boost-2-1280.webp</image:loc></image:image>
     <image:image><image:loc>https://g2portfolio.grovicdata.com/img/projects/g2-boost-3-1280.webp</image:loc></image:image>
     <image:image><image:loc>https://g2portfolio.grovicdata.com/img/projects/g2-boost-4-1280.webp</image:loc></image:image>
+    <image:image><image:loc>https://g2portfolio.grovicdata.com/img/projects/g2-boost-5-1280.webp</image:loc></image:image>
+    <image:image><image:loc>https://g2portfolio.grovicdata.com/img/projects/g2-boost-6-1280.webp</image:loc></image:image>
   </url>
   <url>
     <loc>https://g2portfolio.grovicdata.com/en/projects/g2-boost/</loc>
-    <lastmod>2026-12-13</lastmod>
+    <lastmod>2026-12-14</lastmod>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="pt-BR" href="https://g2portfolio.grovicdata.com/projetos/g2-boost/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://g2portfolio.grovicdata.com/en/projects/g2-boost/"/>
@@ -41,10 +43,12 @@
     <image:image><image:loc>https://g2portfolio.grovicdata.com/img/projects/g2-boost-2-1280.webp</image:loc></image:image>
     <image:image><image:loc>https://g2portfolio.grovicdata.com/img/projects/g2-boost-3-1280.webp</image:loc></image:image>
     <image:image><image:loc>https://g2portfolio.grovicdata.com/img/projects/g2-boost-4-1280.webp</image:loc></image:image>
+    <image:image><image:loc>https://g2portfolio.grovicdata.com/img/projects/g2-boost-5-1280.webp</image:loc></image:image>
+    <image:image><image:loc>https://g2portfolio.grovicdata.com/img/projects/g2-boost-6-1280.webp</image:loc></image:image>
   </url>
   <url>
     <loc>https://g2portfolio.grovicdata.com/projetos/valerium/</loc>
-    <lastmod>2026-12-13</lastmod>
+    <lastmod>2026-12-14</lastmod>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="pt-BR" href="https://g2portfolio.grovicdata.com/projetos/valerium/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://g2portfolio.grovicdata.com/en/projects/valerium/"/>
@@ -56,7 +60,7 @@
   </url>
   <url>
     <loc>https://g2portfolio.grovicdata.com/en/projects/valerium/</loc>
-    <lastmod>2026-12-13</lastmod>
+    <lastmod>2026-12-14</lastmod>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="pt-BR" href="https://g2portfolio.grovicdata.com/projetos/valerium/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://g2portfolio.grovicdata.com/en/projects/valerium/"/>
@@ -68,7 +72,7 @@
   </url>
   <url>
     <loc>https://g2portfolio.grovicdata.com/projetos/prontusmart/</loc>
-    <lastmod>2026-12-13</lastmod>
+    <lastmod>2026-12-14</lastmod>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="pt-BR" href="https://g2portfolio.grovicdata.com/projetos/prontusmart/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://g2portfolio.grovicdata.com/en/projects/prontusmart/"/>
@@ -82,7 +86,7 @@
   </url>
   <url>
     <loc>https://g2portfolio.grovicdata.com/en/projects/prontusmart/</loc>
-    <lastmod>2026-12-13</lastmod>
+    <lastmod>2026-12-14</lastmod>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="pt-BR" href="https://g2portfolio.grovicdata.com/projetos/prontusmart/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://g2portfolio.grovicdata.com/en/projects/prontusmart/"/>
@@ -96,7 +100,7 @@
   </url>
   <url>
     <loc>https://g2portfolio.grovicdata.com/projetos/grovic-data/</loc>
-    <lastmod>2026-12-13</lastmod>
+    <lastmod>2026-12-14</lastmod>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="pt-BR" href="https://g2portfolio.grovicdata.com/projetos/grovic-data/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://g2portfolio.grovicdata.com/en/projects/grovic-data/"/>
@@ -108,7 +112,7 @@
   </url>
   <url>
     <loc>https://g2portfolio.grovicdata.com/en/projects/grovic-data/</loc>
-    <lastmod>2026-12-13</lastmod>
+    <lastmod>2026-12-14</lastmod>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="pt-BR" href="https://g2portfolio.grovicdata.com/projetos/grovic-data/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://g2portfolio.grovicdata.com/en/projects/grovic-data/"/>
@@ -120,7 +124,7 @@
   </url>
   <url>
     <loc>https://g2portfolio.grovicdata.com/projetos/routify/</loc>
-    <lastmod>2026-12-13</lastmod>
+    <lastmod>2026-12-14</lastmod>
     <priority>0.6</priority>
     <xhtml:link rel="alternate" hreflang="pt-BR" href="https://g2portfolio.grovicdata.com/projetos/routify/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://g2portfolio.grovicdata.com/en/projects/routify/"/>
@@ -135,7 +139,7 @@
   </url>
   <url>
     <loc>https://g2portfolio.grovicdata.com/en/projects/routify/</loc>
-    <lastmod>2026-12-13</lastmod>
+    <lastmod>2026-12-14</lastmod>
     <priority>0.6</priority>
     <xhtml:link rel="alternate" hreflang="pt-BR" href="https://g2portfolio.grovicdata.com/projetos/routify/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://g2portfolio.grovicdata.com/en/projects/routify/"/>
@@ -150,7 +154,7 @@
   </url>
   <url>
     <loc>https://g2portfolio.grovicdata.com/projetos/safedoc-df/</loc>
-    <lastmod>2026-12-13</lastmod>
+    <lastmod>2026-12-14</lastmod>
     <priority>0.6</priority>
     <xhtml:link rel="alternate" hreflang="pt-BR" href="https://g2portfolio.grovicdata.com/projetos/safedoc-df/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://g2portfolio.grovicdata.com/en/projects/safedoc-df/"/>
@@ -162,7 +166,7 @@
   </url>
   <url>
     <loc>https://g2portfolio.grovicdata.com/en/projects/safedoc-df/</loc>
-    <lastmod>2026-12-13</lastmod>
+    <lastmod>2026-12-14</lastmod>
     <priority>0.6</priority>
     <xhtml:link rel="alternate" hreflang="pt-BR" href="https://g2portfolio.grovicdata.com/projetos/safedoc-df/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://g2portfolio.grovicdata.com/en/projects/safedoc-df/"/>
@@ -174,7 +178,7 @@
   </url>
   <url>
     <loc>https://g2portfolio.grovicdata.com/projetos/itransfermusic/</loc>
-    <lastmod>2026-12-13</lastmod>
+    <lastmod>2026-12-14</lastmod>
     <priority>0.6</priority>
     <xhtml:link rel="alternate" hreflang="pt-BR" href="https://g2portfolio.grovicdata.com/projetos/itransfermusic/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://g2portfolio.grovicdata.com/en/projects/itransfermusic/"/>
@@ -186,7 +190,7 @@
   </url>
   <url>
     <loc>https://g2portfolio.grovicdata.com/en/projects/itransfermusic/</loc>
-    <lastmod>2026-12-13</lastmod>
+    <lastmod>2026-12-14</lastmod>
     <priority>0.6</priority>
     <xhtml:link rel="alternate" hreflang="pt-BR" href="https://g2portfolio.grovicdata.com/projetos/itransfermusic/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://g2portfolio.grovicdata.com/en/projects/itransfermusic/"/>
@@ -198,7 +202,7 @@
   </url>
   <url>
     <loc>https://g2portfolio.grovicdata.com/projetos/h-drop/</loc>
-    <lastmod>2026-12-13</lastmod>
+    <lastmod>2026-12-14</lastmod>
     <priority>0.6</priority>
     <xhtml:link rel="alternate" hreflang="pt-BR" href="https://g2portfolio.grovicdata.com/projetos/h-drop/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://g2portfolio.grovicdata.com/en/projects/h-drop/"/>
@@ -210,7 +214,7 @@
   </url>
   <url>
     <loc>https://g2portfolio.grovicdata.com/en/projects/h-drop/</loc>
-    <lastmod>2026-12-13</lastmod>
+    <lastmod>2026-12-14</lastmod>
     <priority>0.6</priority>
     <xhtml:link rel="alternate" hreflang="pt-BR" href="https://g2portfolio.grovicdata.com/projetos/h-drop/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://g2portfolio.grovicdata.com/en/projects/h-drop/"/>
@@ -222,7 +226,7 @@
   </url>
   <url>
     <loc>https://g2portfolio.grovicdata.com/projetos/g2cord/</loc>
-    <lastmod>2026-12-13</lastmod>
+    <lastmod>2026-12-14</lastmod>
     <priority>0.6</priority>
     <xhtml:link rel="alternate" hreflang="pt-BR" href="https://g2portfolio.grovicdata.com/projetos/g2cord/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://g2portfolio.grovicdata.com/en/projects/g2cord/"/>
@@ -231,7 +235,7 @@
   </url>
   <url>
     <loc>https://g2portfolio.grovicdata.com/en/projects/g2cord/</loc>
-    <lastmod>2026-12-13</lastmod>
+    <lastmod>2026-12-14</lastmod>
     <priority>0.6</priority>
     <xhtml:link rel="alternate" hreflang="pt-BR" href="https://g2portfolio.grovicdata.com/projetos/g2cord/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://g2portfolio.grovicdata.com/en/projects/g2cord/"/>
@@ -240,7 +244,7 @@
   </url>
   <url>
     <loc>https://g2portfolio.grovicdata.com/projetos/dash-tempo-real/</loc>
-    <lastmod>2026-12-13</lastmod>
+    <lastmod>2026-12-14</lastmod>
     <priority>0.6</priority>
     <xhtml:link rel="alternate" hreflang="pt-BR" href="https://g2portfolio.grovicdata.com/projetos/dash-tempo-real/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://g2portfolio.grovicdata.com/en/projects/dash-tempo-real/"/>
@@ -252,7 +256,7 @@
   </url>
   <url>
     <loc>https://g2portfolio.grovicdata.com/en/projects/dash-tempo-real/</loc>
-    <lastmod>2026-12-13</lastmod>
+    <lastmod>2026-12-14</lastmod>
     <priority>0.6</priority>
     <xhtml:link rel="alternate" hreflang="pt-BR" href="https://g2portfolio.grovicdata.com/projetos/dash-tempo-real/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://g2portfolio.grovicdata.com/en/projects/dash-tempo-real/"/>
@@ -264,7 +268,7 @@
   </url>
   <url>
     <loc>https://g2portfolio.grovicdata.com/projetos/eleicoes-sp-2024-ia/</loc>
-    <lastmod>2026-12-13</lastmod>
+    <lastmod>2026-12-14</lastmod>
     <priority>0.6</priority>
     <xhtml:link rel="alternate" hreflang="pt-BR" href="https://g2portfolio.grovicdata.com/projetos/eleicoes-sp-2024-ia/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://g2portfolio.grovicdata.com/en/projects/eleicoes-sp-2024-ia/"/>
@@ -276,7 +280,7 @@
   </url>
   <url>
     <loc>https://g2portfolio.grovicdata.com/en/projects/eleicoes-sp-2024-ia/</loc>
-    <lastmod>2026-12-13</lastmod>
+    <lastmod>2026-12-14</lastmod>
     <priority>0.6</priority>
     <xhtml:link rel="alternate" hreflang="pt-BR" href="https://g2portfolio.grovicdata.com/projetos/eleicoes-sp-2024-ia/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://g2portfolio.grovicdata.com/en/projects/eleicoes-sp-2024-ia/"/>
@@ -288,7 +292,7 @@
   </url>
   <url>
     <loc>https://g2portfolio.grovicdata.com/projetos/predictwin-lol-ia/</loc>
-    <lastmod>2026-12-13</lastmod>
+    <lastmod>2026-12-14</lastmod>
     <priority>0.6</priority>
     <xhtml:link rel="alternate" hreflang="pt-BR" href="https://g2portfolio.grovicdata.com/projetos/predictwin-lol-ia/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://g2portfolio.grovicdata.com/en/projects/predictwin-lol-ia/"/>
@@ -300,7 +304,7 @@
   </url>
   <url>
     <loc>https://g2portfolio.grovicdata.com/en/projects/predictwin-lol-ia/</loc>
-    <lastmod>2026-12-13</lastmod>
+    <lastmod>2026-12-14</lastmod>
     <priority>0.6</priority>
     <xhtml:link rel="alternate" hreflang="pt-BR" href="https://g2portfolio.grovicdata.com/projetos/predictwin-lol-ia/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://g2portfolio.grovicdata.com/en/projects/predictwin-lol-ia/"/>
@@ -312,7 +316,7 @@
   </url>
   <url>
     <loc>https://g2portfolio.grovicdata.com/projetos/calendario-web/</loc>
-    <lastmod>2026-12-13</lastmod>
+    <lastmod>2026-12-14</lastmod>
     <priority>0.6</priority>
     <xhtml:link rel="alternate" hreflang="pt-BR" href="https://g2portfolio.grovicdata.com/projetos/calendario-web/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://g2portfolio.grovicdata.com/en/projects/calendario-web/"/>
@@ -324,7 +328,7 @@
   </url>
   <url>
     <loc>https://g2portfolio.grovicdata.com/en/projects/calendario-web/</loc>
-    <lastmod>2026-12-13</lastmod>
+    <lastmod>2026-12-14</lastmod>
     <priority>0.6</priority>
     <xhtml:link rel="alternate" hreflang="pt-BR" href="https://g2portfolio.grovicdata.com/projetos/calendario-web/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://g2portfolio.grovicdata.com/en/projects/calendario-web/"/>
@@ -336,7 +340,7 @@
   </url>
   <url>
     <loc>https://g2portfolio.grovicdata.com/projetos/rr-nexus/</loc>
-    <lastmod>2026-12-13</lastmod>
+    <lastmod>2026-12-14</lastmod>
     <priority>0.6</priority>
     <xhtml:link rel="alternate" hreflang="pt-BR" href="https://g2portfolio.grovicdata.com/projetos/rr-nexus/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://g2portfolio.grovicdata.com/en/projects/rr-nexus/"/>
@@ -348,7 +352,7 @@
   </url>
   <url>
     <loc>https://g2portfolio.grovicdata.com/en/projects/rr-nexus/</loc>
-    <lastmod>2026-12-13</lastmod>
+    <lastmod>2026-12-14</lastmod>
     <priority>0.6</priority>
     <xhtml:link rel="alternate" hreflang="pt-BR" href="https://g2portfolio.grovicdata.com/projetos/rr-nexus/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://g2portfolio.grovicdata.com/en/projects/rr-nexus/"/>
@@ -360,7 +364,7 @@
   </url>
   <url>
     <loc>https://g2portfolio.grovicdata.com/projetos/aws-terraform/</loc>
-    <lastmod>2026-12-13</lastmod>
+    <lastmod>2026-12-14</lastmod>
     <priority>0.6</priority>
     <xhtml:link rel="alternate" hreflang="pt-BR" href="https://g2portfolio.grovicdata.com/projetos/aws-terraform/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://g2portfolio.grovicdata.com/en/projects/aws-terraform/"/>
@@ -372,7 +376,7 @@
   </url>
   <url>
     <loc>https://g2portfolio.grovicdata.com/en/projects/aws-terraform/</loc>
-    <lastmod>2026-12-13</lastmod>
+    <lastmod>2026-12-14</lastmod>
     <priority>0.6</priority>
     <xhtml:link rel="alternate" hreflang="pt-BR" href="https://g2portfolio.grovicdata.com/projetos/aws-terraform/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://g2portfolio.grovicdata.com/en/projects/aws-terraform/"/>
@@ -384,7 +388,7 @@
   </url>
   <url>
     <loc>https://g2portfolio.grovicdata.com/projetos/projeto-integrador/</loc>
-    <lastmod>2026-12-13</lastmod>
+    <lastmod>2026-12-14</lastmod>
     <priority>0.6</priority>
     <xhtml:link rel="alternate" hreflang="pt-BR" href="https://g2portfolio.grovicdata.com/projetos/projeto-integrador/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://g2portfolio.grovicdata.com/en/projects/projeto-integrador/"/>
@@ -396,7 +400,7 @@
   </url>
   <url>
     <loc>https://g2portfolio.grovicdata.com/en/projects/projeto-integrador/</loc>
-    <lastmod>2026-12-13</lastmod>
+    <lastmod>2026-12-14</lastmod>
     <priority>0.6</priority>
     <xhtml:link rel="alternate" hreflang="pt-BR" href="https://g2portfolio.grovicdata.com/projetos/projeto-integrador/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://g2portfolio.grovicdata.com/en/projects/projeto-integrador/"/>
@@ -408,7 +412,7 @@
   </url>
   <url>
     <loc>https://g2portfolio.grovicdata.com/projetos/faculdade/</loc>
-    <lastmod>2026-12-13</lastmod>
+    <lastmod>2026-12-14</lastmod>
     <priority>0.6</priority>
     <xhtml:link rel="alternate" hreflang="pt-BR" href="https://g2portfolio.grovicdata.com/projetos/faculdade/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://g2portfolio.grovicdata.com/en/projects/faculdade/"/>
@@ -420,7 +424,7 @@
   </url>
   <url>
     <loc>https://g2portfolio.grovicdata.com/en/projects/faculdade/</loc>
-    <lastmod>2026-12-13</lastmod>
+    <lastmod>2026-12-14</lastmod>
     <priority>0.6</priority>
     <xhtml:link rel="alternate" hreflang="pt-BR" href="https://g2portfolio.grovicdata.com/projetos/faculdade/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://g2portfolio.grovicdata.com/en/projects/faculdade/"/>
@@ -432,7 +436,7 @@
   </url>
   <url>
     <loc>https://g2portfolio.grovicdata.com/projetos/g2store/</loc>
-    <lastmod>2026-12-13</lastmod>
+    <lastmod>2026-12-14</lastmod>
     <priority>0.6</priority>
     <xhtml:link rel="alternate" hreflang="pt-BR" href="https://g2portfolio.grovicdata.com/projetos/g2store/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://g2portfolio.grovicdata.com/en/projects/g2store/"/>
@@ -444,7 +448,7 @@
   </url>
   <url>
     <loc>https://g2portfolio.grovicdata.com/en/projects/g2store/</loc>
-    <lastmod>2026-12-13</lastmod>
+    <lastmod>2026-12-14</lastmod>
     <priority>0.6</priority>
     <xhtml:link rel="alternate" hreflang="pt-BR" href="https://g2portfolio.grovicdata.com/projetos/g2store/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://g2portfolio.grovicdata.com/en/projects/g2store/"/>
@@ -456,7 +460,7 @@
   </url>
   <url>
     <loc>https://g2portfolio.grovicdata.com/projetos/starplex/</loc>
-    <lastmod>2026-12-13</lastmod>
+    <lastmod>2026-12-14</lastmod>
     <priority>0.6</priority>
     <xhtml:link rel="alternate" hreflang="pt-BR" href="https://g2portfolio.grovicdata.com/projetos/starplex/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://g2portfolio.grovicdata.com/en/projects/starplex/"/>
@@ -468,7 +472,7 @@
   </url>
   <url>
     <loc>https://g2portfolio.grovicdata.com/en/projects/starplex/</loc>
-    <lastmod>2026-12-13</lastmod>
+    <lastmod>2026-12-14</lastmod>
     <priority>0.6</priority>
     <xhtml:link rel="alternate" hreflang="pt-BR" href="https://g2portfolio.grovicdata.com/projetos/starplex/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://g2portfolio.grovicdata.com/en/projects/starplex/"/>
@@ -480,7 +484,7 @@
   </url>
   <url>
     <loc>https://g2portfolio.grovicdata.com/projetos/g2buzzfeed/</loc>
-    <lastmod>2026-12-13</lastmod>
+    <lastmod>2026-12-14</lastmod>
     <priority>0.6</priority>
     <xhtml:link rel="alternate" hreflang="pt-BR" href="https://g2portfolio.grovicdata.com/projetos/g2buzzfeed/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://g2portfolio.grovicdata.com/en/projects/g2buzzfeed/"/>
@@ -492,7 +496,7 @@
   </url>
   <url>
     <loc>https://g2portfolio.grovicdata.com/en/projects/g2buzzfeed/</loc>
-    <lastmod>2026-12-13</lastmod>
+    <lastmod>2026-12-14</lastmod>
     <priority>0.6</priority>
     <xhtml:link rel="alternate" hreflang="pt-BR" href="https://g2portfolio.grovicdata.com/projetos/g2buzzfeed/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://g2portfolio.grovicdata.com/en/projects/g2buzzfeed/"/>
@@ -504,7 +508,7 @@
   </url>
   <url>
     <loc>https://g2portfolio.grovicdata.com/projetos/g2hubblog/</loc>
-    <lastmod>2026-12-13</lastmod>
+    <lastmod>2026-12-14</lastmod>
     <priority>0.6</priority>
     <xhtml:link rel="alternate" hreflang="pt-BR" href="https://g2portfolio.grovicdata.com/projetos/g2hubblog/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://g2portfolio.grovicdata.com/en/projects/g2hubblog/"/>
@@ -516,7 +520,7 @@
   </url>
   <url>
     <loc>https://g2portfolio.grovicdata.com/en/projects/g2hubblog/</loc>
-    <lastmod>2026-12-13</lastmod>
+    <lastmod>2026-12-14</lastmod>
     <priority>0.6</priority>
     <xhtml:link rel="alternate" hreflang="pt-BR" href="https://g2portfolio.grovicdata.com/projetos/g2hubblog/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://g2portfolio.grovicdata.com/en/projects/g2hubblog/"/>
@@ -528,7 +532,7 @@
   </url>
   <url>
     <loc>https://g2portfolio.grovicdata.com/projetos/formacoes-dio/</loc>
-    <lastmod>2026-12-13</lastmod>
+    <lastmod>2026-12-14</lastmod>
     <priority>0.6</priority>
     <xhtml:link rel="alternate" hreflang="pt-BR" href="https://g2portfolio.grovicdata.com/projetos/formacoes-dio/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://g2portfolio.grovicdata.com/en/projects/formacoes-dio/"/>
@@ -537,7 +541,7 @@
   </url>
   <url>
     <loc>https://g2portfolio.grovicdata.com/en/projects/formacoes-dio/</loc>
-    <lastmod>2026-12-13</lastmod>
+    <lastmod>2026-12-14</lastmod>
     <priority>0.6</priority>
     <xhtml:link rel="alternate" hreflang="pt-BR" href="https://g2portfolio.grovicdata.com/projetos/formacoes-dio/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://g2portfolio.grovicdata.com/en/projects/formacoes-dio/"/>
@@ -546,12 +550,12 @@
   </url>
   <url>
     <loc>https://g2portfolio.grovicdata.com/cv/gustavo-martins-gripaldi-cv.pdf</loc>
-    <lastmod>2026-12-13</lastmod>
+    <lastmod>2026-12-14</lastmod>
     <priority>0.7</priority>
   </url>
   <url>
     <loc>https://g2portfolio.grovicdata.com/cv/gustavo-martins-gripaldi-cv-en.pdf</loc>
-    <lastmod>2026-12-13</lastmod>
+    <lastmod>2026-12-14</lastmod>
     <priority>0.6</priority>
   </url>
 </urlset>

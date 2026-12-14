@@ -24,8 +24,8 @@ Também conhecido como / also known as: Gustavo Gripaldi, Gustavo Martins, G2Mar
 
 ## G2 Boost (app desktop / desktop app)
 
-- [G2 Boost](https://g2portfolio.grovicdata.com/projetos/g2-boost/): Otimizador de desempenho para jogos no Windows: diagnóstico, debloat, rede e 62 ajustes reversíveis num só app. Versão 0.9.3 (2026-10-28), Windows 10/11 x64.
-- [Download v0.9.3](https://github.com/G2Martins/G2-Boost/releases/download/v0.9.3/G2-Boost_0.9.3_x64-setup.exe): instalador oficial; releases em https://github.com/G2Martins/G2-Boost/releases
+- [G2 Boost](https://g2portfolio.grovicdata.com/projetos/g2-boost/): Otimizador de desempenho para jogos no Windows: diagnóstico, debloat, rede e 64 ajustes reversíveis num só app. Versão 0.13.0 (2026-12-13), Windows 10/11 x64.
+- [Download v0.13.0](https://github.com/G2Martins/G2-Boost/releases/download/v0.13.0/G2-Boost_0.13.0_x64-setup.exe): instalador oficial; releases em https://github.com/G2Martins/G2-Boost/releases
 
 ## Projetos / Projects
 
